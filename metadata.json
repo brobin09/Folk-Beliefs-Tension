@@ -1,0 +1,6 @@
+{
+  "name": "The Southern Press Archival Review",
+  "description": "A scholarly digital monograph and archival facsimile corpus examining folk belief, healing, and commerce across the Southern Black press (1876–1977).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&amp;family=Literata:ital,opsz,wght@0,7..72,300..700;1,7..72,300..700&amp;family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-tertiary-fixed-variant": "#5b4314", "on-background": "#1c1c18", "on-error-container": "#93000a", "background": "#fcf9f3", "surface-variant": "#e5e2dc", "inverse-surface": "#31312d", "primary-fixed": "#ffd9dd", "on-primary-container": "#ed7b90", "surface-container-low": "#f6f3ed", "on-tertiary-fixed": "#271900", "surface-container-high": "#ebe8e2", "tertiary-container": "#473104", "surface-container-highest": "#e5e2dc", "on-tertiary-container": "#ba9962", "primary": "#480017", "error-container": "#ffdad6", "surface": "#fcf9f3", "error": "#ba1a1a", "surface-container": "#f0eee8", "inverse-primary": "#ffb2bd", "on-secondary-container": "#666461", "on-primary-fixed-variant": "#7f263c", "on-secondary-fixed": "#1c1b19", "surface-dim": "#dcdad4", "outline-variant": "#dbc0c3", "on-secondary-fixed-variant": "#484644", "primary-fixed-dim": "#ffb2bd", "inverse-on-surface": "#f3f0ea", "on-surface-variant": "#554244", "on-primary": "#ffffff", "surface-tint": "#9e3d53", "outline": "#887274", "tertiary-fixed": "#ffdeaa", "surface-container-lowest": "#ffffff", "secondary-fixed-dim": "#cac6c2", "on-secondary": "#ffffff", "on-error": "#ffffff", "secondary-fixed": "#e6e2de", "primary-container": "#68132b", "surface-bright": "#fcf9f3", "on-primary-fixed": "#400014", "tertiary-fixed-dim": "#e5c187", "secondary": "#605e5b", "on-surface": "#1c1c18", "tertiary": "#2d1d00", "on-tertiary": "#ffffff", "secondary-container": "#e6e2de" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xl": "3rem", "gutter-desktop": "2.5rem", "margin": "1.25rem", "margin-tablet": "2.5rem", "gutter": "1.5rem", "space-xs": "0.25rem", "space-md": "1rem", "margin-desktop": "4rem", "space-sm": "0.5rem", "space-lg": "1.75rem" }, "fontFamily": { "display-md": [ "Newsreader" ], "headline-md": [ "Newsreader" ], "label-md": [ "DM Sans" ], "headline-lg": [ "Newsreader" ], "body-lg": [ "Literata" ], "body-sm": [ "Literata" ], "display-lg-mobile": [ "Newsreader" ], "display-md-mobile": [ "Newsreader" ], "label-lg": [ "DM Sans" ], "label-sm": [ "DM Sans" ], "headline-sm": [ "Newsreader" ], "body-md": [ "Literata" ], "display-lg": [ "Newsreader" ] }, "fontSize": { "display-md": [ "44px", { "lineHeight": "52px", "letterSpacing": "-0.015em", "fontWeight": "400" } ], "headline-md": [ "24px", { "lineHeight": "32px", "letterSpacing": "-0.005em", "fontWeight": "500" } ], "label-md": [ "11px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500" } ], "headline-lg": [ "32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "body-lg": [ "20px", { "lineHeight": "34px", "letterSpacing": "-0.005em", "fontWeight": "400" } ], "body-sm": [ "14px", { "lineHeight": "22px", "fontWeight": "400" } ], "display-lg-mobile": [ "38px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "400" } ], "display-md-mobile": [ "32px", { "lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "label-lg": [ "13px", { "lineHeight": "18px", "letterSpacing": "0.08em", "fontWeight": "600" } ], "label-sm": [ "10px", { "lineHeight": "14px", "letterSpacing": "0.12em", "fontWeight": "500" } ], "headline-sm": [ "20px", { "lineHeight": "28px", "fontWeight": "600" } ], "body-md": [ "17px", { "lineHeight": "28px", "fontWeight": "400" } ], "display-lg": [ "56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400" } ] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/95 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md"><span class="material-symbols-outlined text-primary text-[28px]">menu_book</span><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight">The Southern Press Archival Review</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase">A Scholarly Digital Monograph • Series IV</span></div></div><nav class="hidden xl:flex items-center gap-space-sm" data-active-classes="bg-primary-container text-on-primary font-semibold"><a class="px-space-sm py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors uppercase" data-path="monograph-essay" href="#">The Monograph Essay</a><a class="px-space-sm py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors uppercase" data-path="facsimile-explorer" href="#">Facsimile &amp; Microfilm Explorer</a><a aria-current="page" class="px-space-sm py-space-xs transition-colors uppercase bg-primary-container text-on-primary font-semibold" data-path="interactive-timeline" href="#">Interactive Timeline (1876–1977)</a><a class="px-space-sm py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors uppercase" data-path="lexicon-concordance" href="#">Lexicon &amp; Semantic Concordance</a><a class="px-space-sm py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors uppercase" data-path="editorial-board-methodology" href="#">Editorial Board &amp; Methodology</a></nav><div class="flex items-center gap-space-sm"><div class="hidden sm:flex items-center bg-surface-container-high rounded p-space-xs"><button class="px-space-xs py-space-xs font-label-sm text-label-sm text-on-surface hover:text-primary transition-colors uppercase font-medium" title="Serif Font Mode" type="button">Serif</button><span class="text-secondary/40 font-label-sm text-label-sm">/</span><button class="px-space-xs py-space-xs font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors uppercase" title="Sans-Serif Font Mode" type="button">Sans</button></div><div class="hidden sm:flex items-center bg-surface-container-high rounded p-space-xs"><button class="px-space-xs py-space-xs font-label-sm text-label-sm text-on-surface hover:text-primary transition-colors uppercase font-medium" title="Day Reading Theme" type="button">Day</button><span class="text-secondary/40 font-label-sm text-label-sm">/</span><button class="px-space-xs py-space-xs font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors uppercase" title="Sepia Reading Theme" type="button">Sepia</button></div><button aria-label="Search Archives" class="p-space-xs text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center" type="button"><span class="material-symbols-outlined text-[20px]">search</span></button><button class="hidden md:flex items-center gap-space-xs bg-primary text-on-primary hover:bg-primary-container transition-colors px-space-md py-space-xs rounded" type="button"><span class="material-symbols-outlined text-[16px]">format_quote</span><span class="font-label-sm text-label-sm uppercase tracking-wider">Cite / Export</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Breadcrumb & Archival Monograph Header Section -->
+<section class="w-full bg-surface-container-low border-b-0 pb-space-lg">
+<div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop pt-space-lg">
+<!-- Docket Breadcrumb Bar -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm mb-space-md">
+<div class="flex items-center gap-space-xs font-label-md text-label-md uppercase tracking-wider text-secondary">
+<span class="hover:text-primary transition-colors cursor-pointer">Dossier Chronology</span>
+<span>/</span>
+<span class="text-primary font-semibold">Series IV: Historical Micrographic Corpus</span>
+<span>/</span>
+<span class="text-on-surface-variant">Archival Reel ID: GA-VA-NC-SC-101Y</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="inline-flex items-center gap-space-xs bg-surface-container-highest px-space-sm py-1 rounded text-label-sm font-label-sm text-on-surface-variant font-medium">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+            2,265 FACSIMILE MICROFORMS INDEXED
+          </span>
+<span class="inline-flex items-center gap-1 bg-surface-container-high px-space-sm py-1 rounded text-label-sm font-label-sm text-tertiary">
+<span class="material-symbols-outlined text-[14px]">account_balance</span>
+            TEI-P5 CONCORDANCE VERIFIED
+          </span>
+</div>
+</div>
+<!-- Main Editorial Broadsheet Masthead Box -->
+<div class="bg-surface-container p-space-lg lg:p-space-xl rounded-lg shadow-sm relative overflow-hidden">
+<!-- Archival watermark texture subtle element -->
+<div class="absolute -right-12 -top-12 opacity-[0.04] pointer-events-none select-none text-primary">
+<span class="material-symbols-outlined text-[320px]">newspaper</span>
+</div>
+<div class="relative z-10 max-w-4xl">
+<div class="flex items-center gap-space-xs mb-space-xs">
+<span class="bg-primary text-on-primary px-space-sm py-space-xs rounded font-label-sm text-label-sm uppercase tracking-widest font-semibold">
+              Scholarly Chronology (1876–1977)
+            </span>
+<span class="font-label-sm text-label-sm uppercase text-on-secondary-container tracking-wider">
+              Special Investigative Monograph • Series Vol. IV
+            </span>
+</div>
+<h1 class="font-display-lg text-display-lg text-primary mb-space-sm leading-[1.08] tracking-tight">
+            Chronology of Contradiction: 101 Years Across the Southern Black Press
+          </h1>
+<p class="font-body-lg text-body-lg text-secondary mb-space-md leading-relaxed">
+            A dynamic chronological inspection of 2,265 microform pages, courtroom dockets, editorial campaigns, and shifting metaphysical terminology across Georgia, Virginia, North Carolina, and South Carolina.
+          </p>
+<!-- Historical Metric Sparks -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-sm pt-space-xs border-t border-outline-variant/30">
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-primary font-serif">101</span>
+<span class="font-label-sm text-label-sm text-on-secondary-container uppercase">Years Documented</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-primary font-serif">6</span>
+<span class="font-label-sm text-label-sm text-on-secondary-container uppercase">Regional Broadsheets</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-primary font-serif">16</span>
+<span class="font-label-sm text-label-sm text-on-secondary-container uppercase">Atlanta Daily World Cases</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-primary font-serif">100%</span>
+<span class="font-label-sm text-label-sm text-on-secondary-container uppercase">Library of Congress Mirrored</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Controls & Multi-dimensional Filter Bar -->
+<section class="sticky top-20 z-40 bg-surface/95 backdrop-blur-md shadow-sm py-space-sm">
+<div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex flex-col gap-space-sm">
+<!-- Primary Era Slider / Decades Selector -->
+<div class="flex items-center justify-between gap-space-md flex-wrap pb-1 border-b border-outline-variant/40">
+<div class="flex items-center gap-space-xs overflow-x-auto py-1 scrollbar-none w-full xl:w-auto" id="era-filter-group">
+<span class="font-label-sm text-label-sm uppercase text-secondary font-bold mr-space-xs shrink-0 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">calendar_view_week</span> Era:
+          </span>
+<button class="era-btn active-era bg-primary text-on-primary px-space-sm py-1 rounded text-label-sm font-label-sm transition-all whitespace-nowrap" data-era="all" type="button">
+            All Decades (1876–1977)
+          </button>
+<button class="era-btn bg-surface-container-high hover:bg-surface-variant text-on-surface px-space-sm py-1 rounded text-label-sm font-label-sm transition-all whitespace-nowrap" data-era="reconstruction" type="button">
+            Reconstruction &amp; Gilded Age (1876–1899)
+          </button>
+<button class="era-btn bg-surface-container-high hover:bg-surface-variant text-on-surface px-space-sm py-1 rounded text-label-sm font-label-sm transition-all whitespace-nowrap" data-era="jimcrow" type="button">
+            Jim Crow &amp; Public Health (1900–1929)
+          </button>
+<button class="era-btn bg-surface-container-high hover:bg-surface-variant text-on-surface px-space-sm py-1 rounded text-label-sm font-label-sm transition-all whitespace-nowrap" data-era="depression" type="button">
+            Depression &amp; Malpractice (1930–1949)
+          </button>
+<button class="era-btn bg-surface-container-high hover:bg-surface-variant text-on-surface px-space-sm py-1 rounded text-label-sm font-label-sm transition-all whitespace-nowrap" data-era="civilrights" type="button">
+            Civil Rights &amp; Cosmology (1950–1977)
+          </button>
+</div>
+<!-- Facsimile / Verification Mode Quick Toggle -->
+<div class="flex items-center gap-space-xs shrink-0">
+<span class="font-label-sm text-label-sm uppercase text-secondary font-semibold hidden md:inline">Source Type:</span>
+<button class="filter-chip flex items-center gap-1 px-space-sm py-1 rounded bg-surface-container-highest text-on-surface font-label-sm text-label-sm hover:bg-primary-container hover:text-on-primary transition-all" id="btn-toggle-images" type="button">
+<span class="material-symbols-outlined text-[14px]">image</span>
+<span>Microform Images (<span id="img-count">8</span>)</span>
+</button>
+<button class="filter-chip flex items-center gap-1 px-space-sm py-1 rounded bg-surface-container-highest text-on-surface font-label-sm text-label-sm hover:bg-primary-container hover:text-on-primary transition-all" id="btn-toggle-ocr" type="button">
+<span class="material-symbols-outlined text-[14px]">document_scanner</span>
+<span>OCR Transcripts (<span id="ocr-count">8</span>)</span>
+</button>
+</div>
+</div>
+<!-- Secondary Dimensions: Broadsheet Paper & Thematic Axis -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-sm items-center">
+<!-- Newspaper Selector -->
+<div class="md:col-span-6 flex items-center gap-space-xs overflow-x-auto py-1 scrollbar-none">
+<span class="font-label-sm text-label-sm uppercase text-secondary font-semibold shrink-0">Broadsheet:</span>
+<div class="flex items-center gap-space-xs shrink-0" id="paper-filter-group">
+<button class="paper-btn active-paper text-label-sm font-label-sm bg-primary text-on-primary px-space-xs py-0.5 rounded" data-paper="all" type="button">All Outlets</button>
+<button class="paper-btn text-label-sm font-label-sm bg-surface-container-high text-on-surface-variant hover:text-on-surface px-space-xs py-0.5 rounded" data-paper="savannah" type="button">Savannah Tribune (GA)</button>
+<button class="paper-btn text-label-sm font-label-sm bg-surface-container-high text-on-surface-variant hover:text-on-surface px-space-xs py-0.5 rounded" data-paper="richmond" type="button">Richmond Planet (VA)</button>
+<button class="paper-btn text-label-sm font-label-sm bg-surface-container-high text-on-surface-variant hover:text-on-surface px-space-xs py-0.5 rounded" data-paper="palmetto" type="button">Palmetto Leader (SC)</button>
+<button class="paper-btn text-label-sm font-label-sm bg-surface-container-high text-on-surface-variant hover:text-on-surface px-space-xs py-0.5 rounded" data-paper="atlanta" type="button">Atlanta Daily World (GA)</button>
+<button class="paper-btn text-label-sm font-label-sm bg-surface-container-high text-on-surface-variant hover:text-on-surface px-space-xs py-0.5 rounded" data-paper="carolina" type="button">Carolina Times (NC)</button>
+</div>
+</div>
+<!-- Thematic Category Dropdown/Pills -->
+<div class="md:col-span-6 flex items-center justify-start md:justify-end gap-space-xs overflow-x-auto py-1 scrollbar-none">
+<span class="font-label-sm text-label-sm uppercase text-secondary font-semibold shrink-0">Axis:</span>
+<div class="flex items-center gap-space-xs shrink-0" id="theme-filter-group">
+<button class="theme-btn active-theme text-label-sm font-label-sm bg-secondary-container text-on-secondary-fixed px-space-xs py-0.5 rounded" data-theme="all" type="button">All Themes</button>
+<button class="theme-btn text-label-sm font-label-sm bg-surface-container-high text-on-surface-variant hover:text-on-surface px-space-xs py-0.5 rounded" data-theme="commerce" type="button">Commercial Ads</button>
+<button class="theme-btn text-label-sm font-label-sm bg-surface-container-high text-on-surface-variant hover:text-on-surface px-space-xs py-0.5 rounded" data-theme="health" type="button">Root vs Medicine</button>
+<button class="theme-btn text-label-sm font-label-sm bg-surface-container-high text-on-surface-variant hover:text-on-surface px-space-xs py-0.5 rounded" data-theme="pulpit" type="button">Pulpit vs Mediums</button>
+<button class="theme-btn text-label-sm font-label-sm bg-surface-container-high text-on-surface-variant hover:text-on-surface px-space-xs py-0.5 rounded" data-theme="court" type="button">Police Court</button>
+<button class="theme-btn text-label-sm font-label-sm bg-surface-container-high text-on-surface-variant hover:text-on-surface px-space-xs py-0.5 rounded" data-theme="cosmology" type="button">Cosmology</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Chronological Timeline Broadsheet Corpus Grid -->
+<main class="w-full max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Left Column: Chronological Spine (8 Columns on Large Viewport) -->
+<div class="lg:col-span-8 flex flex-col space-y-space-xl relative">
+<!-- Visual Timeline Spine Line (Left-anchored vertical rule) -->
+<div class="absolute left-4 md:left-8 top-4 bottom-4 w-[2px] bg-outline-variant/40 -z-10"></div>
+<!-- 1886-1887: Savannah Tribune Record -->
+<article class="timeline-node relative pl-10 md:pl-20 group transition-all duration-300" data-era="reconstruction" data-paper="savannah" data-theme="commerce">
+<!-- Spine Indicator Node -->
+<div class="absolute left-2 md:left-6 top-3 w-5 h-5 rounded-full bg-surface-container-lowest border-4 border-primary flex items-center justify-center -translate-x-1/2 group-hover:scale-125 transition-transform"></div>
+<!-- Chronology Header Docket -->
+<div class="bg-surface-container-high rounded-t px-space-md py-space-xs flex flex-wrap items-center justify-between gap-space-xs border-b border-outline-variant/30">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm">
+<span class="font-headline-sm text-headline-sm font-serif text-primary">1886–1887</span>
+<span class="text-secondary">•</span>
+<span class="font-bold text-on-surface">The Savannah Tribune</span>
+<span class="text-on-surface-variant">(Chatham County, Georgia)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="bg-tertiary-container text-on-tertiary-container px-space-xs py-0.5 rounded text-label-sm font-label-sm font-medium">Classified Advertising</span>
+<span class="bg-surface-container-lowest text-secondary px-space-xs py-0.5 rounded text-label-sm font-label-sm">LOC Reel: 0029-ST</span>
+</div>
+</div>
+<!-- Main Broadside Card Content -->
+<div class="bg-surface-container-low p-space-md md:p-space-lg rounded-b shadow-sm hover:shadow-md transition-shadow">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-space-xs hover:text-primary transition-colors cursor-pointer card-title" onclick="openArchivalDrawer('node-1886')">
+              The “Queen &amp; Star Fortune Teller” &amp; Madame A. A. Smith on Price Street
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+              Early front-page adjacent classifieds guaranteed lucky policy lottery numbers, reuniting severed domestic ties, and claimed uncanny clairvoyant powers as “a gift directly from the Almighty God”—strikingly positioned directly adjacent to respectable Savannah Baptist church assemblies and fraternal lodge rolls.
+            </p>
+<!-- Dual Facsimile & Transcription Broadsheet Inset -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-md bg-surface-container p-space-md rounded">
+<div class="md:col-span-5 relative group/img overflow-hidden rounded bg-surface-dim h-48 md:h-auto">
+<img class="w-full h-full object-cover grayscale contrast-125" data-alt="A high-contrast sepia scan of an authentic 1887 Savannah Tribune newsprint column. Old Victorian woodcut display typography advertises Madame A. A. Smith, Clairvoyant and Palm Reader on Price Street, alongside weathered typographic notices for St. Philip AME Church, aged paper fibers and slight ink bleed." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBN7Uf3VuA_zXq7FG-88La22tnA0RBIRVQ4a_lK7VDl4ZV-1nlbunG62L25wGD4XLhrwZ7XDjz07wIWWiju1jFExT_tbhkkKlu42PABQqWlOnRyNfYPJILz2jECJJPtT9WxPr8upq-gZgjp-z7Ddy9LjS9eY2JteGzpcfTdg11vQA3gXlY_4_WXkdmi93uPeuU2Ik-wBy6EA1HEAJR85FbyXqc7yYvGwi9P9NHy8xw"/>
+<div class="absolute bottom-1 right-1 bg-inverse-surface/80 text-inverse-on-surface text-label-sm font-label-sm px-1 rounded flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px]">search</span> Microfilm #481
+                </div>
+</div>
+<div class="md:col-span-7 flex flex-col justify-between">
+<blockquote class="font-body-sm text-body-sm text-secondary italic border-l-2 border-primary-container pl-space-sm mb-space-xs">
+                  “MADAME A. A. SMITH, the celebrated clairvoyant of Price St., will tell your past, present and future without asking questions. Can bring back wayward husbands, lift lingering curses, and reveal lucky numbers. Fees modest.”
+                </blockquote>
+<div class="pt-space-xs flex flex-wrap items-center justify-between gap-space-xs font-label-sm text-label-sm">
+<span class="text-on-secondary-container">Oct 23, 1886 • Page 3, Col 4</span>
+<button class="text-primary hover:text-primary-container font-semibold flex items-center gap-1 transition-colors" onclick="openArchivalDrawer('node-1886')" type="button">
+<span>Inspect Microfiche</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Archival Metadata Badges -->
+<div class="mt-space-md flex flex-wrap items-center gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Keywords:</span>
+<span class="bg-surface-container-highest px-space-xs py-0.5 rounded font-label-sm text-label-sm text-secondary">Price Street</span>
+<span class="bg-surface-container-highest px-space-xs py-0.5 rounded font-label-sm text-label-sm text-secondary">Policy Lottery Numbers</span>
+<span class="bg-surface-container-highest px-space-xs py-0.5 rounded font-label-sm text-label-sm text-secondary">Divine Clairvoyance</span>
+<span class="bg-surface-container-highest px-space-xs py-0.5 rounded font-label-sm text-label-sm text-secondary">Church Page Contiguity</span>
+</div>
+</div>
+</article>
+<!-- 1893: Savannah Tribune Record -->
+<article class="timeline-node relative pl-10 md:pl-20 group transition-all duration-300" data-era="reconstruction" data-paper="savannah" data-theme="health">
+<div class="absolute left-2 md:left-6 top-3 w-5 h-5 rounded-full bg-surface-container-lowest border-4 border-primary flex items-center justify-center -translate-x-1/2 group-hover:scale-125 transition-transform"></div>
+<div class="bg-surface-container-high rounded-t px-space-md py-space-xs flex flex-wrap items-center justify-between gap-space-xs border-b border-outline-variant/30">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm">
+<span class="font-headline-sm text-headline-sm font-serif text-primary">1893</span>
+<span class="text-secondary">•</span>
+<span class="font-bold text-on-surface">The Savannah Tribune</span>
+<span class="text-on-surface-variant">(Ogeechee River Basin, Georgia)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="bg-tertiary-container text-on-tertiary-container px-space-xs py-0.5 rounded text-label-sm font-label-sm font-medium">Public Health vs. Root Men</span>
+<span class="bg-surface-container-lowest text-secondary px-space-xs py-0.5 rounded text-label-sm font-label-sm">DigitalNC #ST-1893-V</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-md md:p-space-lg rounded-b shadow-sm hover:shadow-md transition-shadow">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-space-xs hover:text-primary transition-colors cursor-pointer card-title" onclick="openArchivalDrawer('node-1893')">
+              Scipio’s Columns &amp; The Voodoo Man on the Ogeechee
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+              A scathing series of editorial dispatches penned under the pseudonym “Scipio” confronted Chatham County’s educated middle class. Scipio contrasted the slow adoption of university-trained Black physicians with rural coastal reliance on root practitioners who buried dead reptiles and lodestones beneath cabin doorsteps.
+            </p>
+<div class="bg-surface-container p-space-md rounded flex flex-col md:flex-row gap-space-md items-center">
+<div class="flex-1">
+<span class="font-label-sm text-label-sm uppercase text-primary font-bold tracking-wider mb-1 block">Lead Editorial • May 6, 1893</span>
+<p class="font-body-sm text-body-sm text-on-surface italic">
+                  “Shall our enlightened citizens permit the serpent-bag and graveyard dirt to eclipse the thermometer and surgical cleanliness? We pride ourselves upon colleges and institutes, yet fifty paces into the tidal marshes of the Ogeechee, our brethren pay silver dollars to an illiterate conjurer to dig up a dried lizard.”
+                </p>
+<div class="mt-space-sm flex items-center gap-space-md font-label-sm text-label-sm text-secondary">
+<span>Author: Pseud. “Scipio”</span>
+<span>Page 2, Editorial Broadsheet</span>
+</div>
+</div>
+<button class="shrink-0 bg-primary text-on-primary hover:bg-primary-container px-space-md py-space-xs rounded font-label-sm text-label-sm uppercase transition-colors" onclick="openArchivalDrawer('node-1893')" type="button">
+                View TEI Transcription
+              </button>
+</div>
+</div>
+</article>
+<!-- 1913-1915: The Tetanus Trials & South Carolina Coast -->
+<article class="timeline-node relative pl-10 md:pl-20 group transition-all duration-300" data-era="jimcrow" data-paper="savannah" data-theme="health">
+<div class="absolute left-2 md:left-6 top-3 w-5 h-5 rounded-full bg-surface-container-lowest border-4 border-primary flex items-center justify-center -translate-x-1/2 group-hover:scale-125 transition-transform"></div>
+<div class="bg-surface-container-high rounded-t px-space-md py-space-xs flex flex-wrap items-center justify-between gap-space-xs border-b border-outline-variant/30">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm">
+<span class="font-headline-sm text-headline-sm font-serif text-primary">1913–1915</span>
+<span class="text-secondary">•</span>
+<span class="font-bold text-on-surface">Savannah Tribune &amp; S.C. Sea Islands</span>
+<span class="text-on-surface-variant">(Savannah &amp; Beaufort Gazette)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="bg-error-container text-on-error-container px-space-xs py-0.5 rounded text-label-sm font-label-sm font-medium">Public Health Crisis</span>
+<span class="bg-surface-container-lowest text-secondary px-space-xs py-0.5 rounded text-label-sm font-label-sm">Record: GA-MED-1914</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-md md:p-space-lg rounded-b shadow-sm hover:shadow-md transition-shadow">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-space-xs hover:text-primary transition-colors cursor-pointer card-title" onclick="openArchivalDrawer('node-1913')">
+              The Tetanus Trials &amp; “The 100 Deaths Charge”
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+              Chatham and Beaufort health superintendents leveled an incendiary municipal accusation claiming over 100 preventable infantile lockjaw fatalities were directly caused by unlicensed conjure practitioners treating umbilical cords with soot, cobwebs, and rancid hog lard instead of sterile carbolic dressing.
+            </p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="bg-surface-container p-space-md rounded">
+<span class="font-label-sm text-label-sm uppercase text-secondary font-bold block mb-1">Municipal Health Report (1914)</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Dr. W. F. Brunner charged that coastal midwives operating under folk root oaths refused clinical antiseptic washes, substituting clay poultices and cow-dung infusions, sparking a bitter racial inquiry in the city council.
+                </p>
+</div>
+<div class="bg-surface-container p-space-md rounded">
+<span class="font-label-sm text-label-sm uppercase text-primary font-bold block mb-1">Tribune Editorial Rebuttal</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  The Tribune editorial board vigorously disputed white physician claims of racial ignorance while simultaneously calling upon Black fraternal orders to fund district nurses and expel uncertified charlatans.
+                </p>
+</div>
+</div>
+</div>
+</article>
+<!-- 1923-1926: The Banned Ads Paradox -->
+<article class="timeline-node relative pl-10 md:pl-20 group transition-all duration-300" data-era="jimcrow" data-paper="palmetto" data-theme="commerce">
+<div class="absolute left-2 md:left-6 top-3 w-5 h-5 rounded-full bg-surface-container-lowest border-4 border-primary flex items-center justify-center -translate-x-1/2 group-hover:scale-125 transition-transform"></div>
+<div class="bg-surface-container-high rounded-t px-space-md py-space-xs flex flex-wrap items-center justify-between gap-space-xs border-b border-outline-variant/30">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm">
+<span class="font-headline-sm text-headline-sm font-serif text-primary">1923–1926</span>
+<span class="text-secondary">•</span>
+<span class="font-bold text-on-surface">The Palmetto Leader &amp; Savannah Tribune</span>
+<span class="text-on-surface-variant">(Columbia, S.C.)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="bg-secondary-container text-on-secondary-fixed px-space-xs py-0.5 rounded text-label-sm font-label-sm font-medium">Commercial Hypocrisy</span>
+<span class="bg-surface-container-lowest text-secondary px-space-xs py-0.5 rounded text-label-sm font-label-sm">PL-MICRO-VOL2</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-md md:p-space-lg rounded-b shadow-sm hover:shadow-md transition-shadow">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-space-xs hover:text-primary transition-colors cursor-pointer card-title" onclick="openArchivalDrawer('node-1923')">
+              The Banned Ads Paradox: Editorial Purity vs. 23 Madame Sarah Placements
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+              In July 1923, the managing editor issued a sanctimonious front-page proclamation banning all fraudulent voodoo rings, lucky lodestones, and mail-order oil advertisements. Yet an archival corpus review reveals that over the subsequent 18 months, 23 issues carried prominent two-column notices for “Madame Sarah, Gifted Palmist of Beaufort.”
+            </p>
+<div class="bg-surface-container p-space-md rounded flex items-center justify-between flex-wrap gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[28px]">account_balance_wallet</span>
+<div>
+<span class="font-label-sm text-label-sm uppercase text-secondary font-bold block">Classified Revenue vs Moral Crusade</span>
+<span class="font-body-sm text-body-sm text-on-surface">Estimated ad revenue was $14.50 per run—sufficient to purchase three 500-lb newsprint rolls during lean winter circulation.</span>
+</div>
+</div>
+<button class="text-label-sm font-label-sm bg-surface-container-highest hover:bg-primary hover:text-on-primary px-space-sm py-1 rounded transition-colors uppercase" onclick="openArchivalDrawer('node-1923')" type="button">
+                Compare Microform Runs
+              </button>
+</div>
+</div>
+</article>
+<!-- 1927-1928: The Battle of Fifth Street Baptist -->
+<article class="timeline-node relative pl-10 md:pl-20 group transition-all duration-300" data-era="jimcrow" data-paper="richmond" data-theme="pulpit">
+<div class="absolute left-2 md:left-6 top-3 w-5 h-5 rounded-full bg-surface-container-lowest border-4 border-primary flex items-center justify-center -translate-x-1/2 group-hover:scale-125 transition-transform"></div>
+<div class="bg-surface-container-high rounded-t px-space-md py-space-xs flex flex-wrap items-center justify-between gap-space-xs border-b border-outline-variant/30">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm">
+<span class="font-headline-sm text-headline-sm font-serif text-primary">1927–1928</span>
+<span class="text-secondary">•</span>
+<span class="font-bold text-on-surface">The Richmond Planet</span>
+<span class="text-on-surface-variant">(Richmond, Virginia)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="bg-tertiary-container text-on-tertiary-container px-space-xs py-0.5 rounded text-label-sm font-label-sm font-medium">Pulpit vs. Mediumship</span>
+<span class="bg-surface-container-lowest text-secondary px-space-xs py-0.5 rounded text-label-sm font-label-sm">VA-RP-2810</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-md md:p-space-lg rounded-b shadow-sm hover:shadow-md transition-shadow">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-space-xs hover:text-primary transition-colors cursor-pointer card-title" onclick="openArchivalDrawer('node-1927')">
+              The Battle of Fifth Street Baptist: Morris vs. Becton
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+              Rev. Charles S. Morris unleashed a pulpit thunderclap denouncing Sister Josephine Becton’s 75-cent spirit séances on Leigh Street as demonic necromancy. Crusading editor John Mitchell Jr. conducted an exclusive five-column investigative interview defending Becton as a legitimate practitioner of “scientific African spiritualism.”
+            </p>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-md bg-surface-container p-space-md rounded">
+<div class="md:col-span-5 h-44 rounded bg-surface-dim overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale contrast-125" data-alt="Wood engraving illustration and grainy newsprint portrait of Sister Josephine Becton, dressed in 1920s high collar dress holding a spirit trumpet, flanked by bold 1927 Richmond Planet headline 'Necromancy or Holy Spiritualism?' with aged ink grain and vintage typography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzkubBolFC18RLA5aKED2BkxIQ6A4BS02vSkS5ld94X_STFyFfhVwk854WDkFVAZqvmEhORVYHquNqBfB_bLn2c9Je1mB9UsS1n-RJbLw_4Rpt87o8JeOOBtYOObfCZlY4VKSaT_XehNpNgyDZgAfF57xZW3gz3_bktplPEe1lz4OPUJ8ADQQrcR4GemcLQcsrt8RB9OPDW7kIl-_AIGidfXw8LyB-dBLvrxC9N0I"/>
+</div>
+<div class="md:col-span-7 flex flex-col justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold">John Mitchell Jr. Editorial Dispatch</span>
+<p class="font-body-sm text-body-sm text-on-surface italic mt-1">
+                    “If the Christian church claims communication with the Holy Ghost, by what canon of logic do our reverend doctors consign a woman of our own race to prison merely because she hears the whispers of our departed ancestors?”
+                  </p>
+</div>
+<div class="mt-space-xs flex justify-end">
+<button class="text-primary hover:text-primary-container text-label-sm font-label-sm font-semibold flex items-center gap-1" onclick="openArchivalDrawer('node-1927')" type="button">
+                    Read Mitchell’s Planet Column →
+                  </button>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- 1940-1941: Blanch Sowell & Gammon TB Monograph -->
+<article class="timeline-node relative pl-10 md:pl-20 group transition-all duration-300" data-era="depression" data-paper="palmetto" data-theme="health">
+<div class="absolute left-2 md:left-6 top-3 w-5 h-5 rounded-full bg-surface-container-lowest border-4 border-primary flex items-center justify-center -translate-x-1/2 group-hover:scale-125 transition-transform"></div>
+<div class="bg-surface-container-high rounded-t px-space-md py-space-xs flex flex-wrap items-center justify-between gap-space-xs border-b border-outline-variant/30">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm">
+<span class="font-headline-sm text-headline-sm font-serif text-primary">1940–1941</span>
+<span class="text-secondary">•</span>
+<span class="font-bold text-on-surface">The Palmetto Leader &amp; Gammon Seminary</span>
+<span class="text-on-surface-variant">(Atlanta, GA &amp; Columbia, SC)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="bg-tertiary-container text-on-tertiary-container px-space-xs py-0.5 rounded text-label-sm font-label-sm font-medium">Tuberculosis &amp; Folklore</span>
+<span class="bg-surface-container-lowest text-secondary px-space-xs py-0.5 rounded text-label-sm font-label-sm">GAMMON-40-TH</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-md md:p-space-lg rounded-b shadow-sm hover:shadow-md transition-shadow">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-space-xs hover:text-primary transition-colors cursor-pointer card-title" onclick="openArchivalDrawer('node-1940')">
+              Blanch Sowell’s Field Diary &amp; The Gammon TB Monograph
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+              South Carolina State TB Public Health Nurse Blanch Sowell filed field dispatches revealing that rural patients diagnosed with consumption were surreptitiously drinking silver-coin decoctions and burying beef hearts under moonlit pines rather than entering segregated sanatorium wards. The crisis culminated in Terry Hurley’s seminal seminary prize thesis, “Belief in Voodoo Impedes TB Work.”
+            </p>
+<div class="bg-surface-container p-space-md rounded">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">medical_services</span>
+<div>
+<span class="font-label-sm text-label-sm font-bold uppercase text-secondary">Archival Finding: Case Docket #SC-TB-412</span>
+<p class="font-body-sm text-body-sm text-on-surface mt-1">
+                    Nurse Sowell observed: “In Marion and Horry counties, the root doctor visits three days before the visiting physician. The patient hides the sputa cups, convinced that white doctors collect bodily humors for state laboratories.”
+                  </p>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- 1948: The Alma Clark Malpractice Trials (The 16-Entry ADW Campaign) -->
+<article class="timeline-node relative pl-10 md:pl-20 group transition-all duration-300" data-era="depression" data-paper="atlanta" data-theme="court">
+<div class="absolute left-2 md:left-6 top-3 w-5 h-5 rounded-full bg-surface-container-lowest border-4 border-error flex items-center justify-center -translate-x-1/2 group-hover:scale-125 transition-transform"></div>
+<div class="bg-error-container/40 rounded-t px-space-md py-space-xs flex flex-wrap items-center justify-between gap-space-xs border-b border-error/20">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm">
+<span class="font-headline-sm text-headline-sm font-serif text-error">1948</span>
+<span class="text-secondary">•</span>
+<span class="font-bold text-on-surface">Atlanta Daily World</span>
+<span class="text-on-surface-variant">(Fulton County Police Recorder)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="bg-error text-on-error px-space-xs py-0.5 rounded text-label-sm font-label-sm font-semibold">16-Part Front Page Campaign</span>
+<span class="bg-surface-container-lowest text-secondary px-space-xs py-0.5 rounded text-label-sm font-label-sm">ADW-48-CRIM-16</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-md md:p-space-lg rounded-b shadow-sm hover:shadow-md transition-shadow border-l-2 border-error">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-space-xs hover:text-error transition-colors cursor-pointer card-title" onclick="openArchivalDrawer('node-1948')">
+              The Alma Clark Malpractice Trials &amp; C.A. Scott’s “Atlanta Speaks” Forum
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+              A watershed 16-entry investigative series erupted following the agonizing death of Alma Clark from uremic poisoning after “Dr.” James Ford and Bishop Crockett administered turpentine enemas and charged $350 for astrological banishments. When Ford paid his staggering $1,000 cash fine using crisp hundred-dollar bills peeled from a roll in the courtroom, publisher C.A. Scott penned the landmark “Mister John Q. Public” editorial demanding whether Black newspapers must choose between classified survival and communal protection.
+            </p>
+<!-- Expanded Primary Source Document Box -->
+<div class="bg-surface-container p-space-md rounded space-y-space-sm">
+<div class="flex items-center justify-between border-b border-outline-variant/30 pb-space-xs">
+<span class="font-label-sm text-label-sm uppercase font-bold text-primary">Front Page Headline Reproduction • July 18, 1948</span>
+<span class="bg-surface-container-highest px-space-xs py-0.5 rounded font-label-sm text-label-sm font-mono">$1,000 Fine Paid in Cash</span>
+</div>
+<blockquote class="font-body-md text-body-md text-on-surface italic">
+                “Must the Negro press continue to publish notices of so-called 'Professors' and 'Bishops' whose only temple is ignorance and whose sacrament is commercial murder? We call upon our readers to answer in this forum.”
+              </blockquote>
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-secondary-container pt-1">
+<span>Judge Luke Arnold, Fulton County Criminal Court</span>
+<button class="text-error hover:underline font-semibold" onclick="openArchivalDrawer('node-1948')" type="button">
+                  Examine All 16 Docket Articles →
+                </button>
+</div>
+</div>
+</div>
+</article>
+<!-- 1957: H. Albert Smith's "Life Is Like That" Crusade -->
+<article class="timeline-node relative pl-10 md:pl-20 group transition-all duration-300" data-era="civilrights" data-paper="carolina" data-theme="pulpit">
+<div class="absolute left-2 md:left-6 top-3 w-5 h-5 rounded-full bg-surface-container-lowest border-4 border-primary flex items-center justify-center -translate-x-1/2 group-hover:scale-125 transition-transform"></div>
+<div class="bg-surface-container-high rounded-t px-space-md py-space-xs flex flex-wrap items-center justify-between gap-space-xs border-b border-outline-variant/30">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm">
+<span class="font-headline-sm text-headline-sm font-serif text-primary">1957</span>
+<span class="text-secondary">•</span>
+<span class="font-bold text-on-surface">The Carolina Times</span>
+<span class="text-on-surface-variant">(Durham, North Carolina)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="bg-tertiary-container text-on-tertiary-container px-space-xs py-0.5 rounded text-label-sm font-label-sm font-medium">Pulpit Column</span>
+<span class="bg-surface-container-lowest text-secondary px-space-xs py-0.5 rounded text-label-sm font-label-sm">CT-NC-1957-H</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-md md:p-space-lg rounded-b shadow-sm hover:shadow-md transition-shadow">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-space-xs hover:text-primary transition-colors cursor-pointer card-title" onclick="openArchivalDrawer('node-1957')">
+              H. Albert Smith’s “Life Is Like That” Crusade: Purging the Religious Racketeers
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+              Syndicated minister-columnist H. Albert Smith launched a syndicated crusade against “sanctified mail-order racketeers” selling consecrated prayer cloths, holy sand from the River Jordan, and brass mojo bags to elderly domestic workers across Piedmont factory towns.
+            </p>
+<div class="bg-surface-container p-space-md rounded flex items-center gap-space-md">
+<div class="w-12 h-12 rounded bg-surface-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[28px]">mail</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm uppercase font-bold text-secondary">The Postal Fraud Inspection of 1957</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+                  Smith coordinated with the U.S. Post Office Inspector in Raleigh, leading to the indictment of three mail-order enterprises that processed over $60,000 annually in bogus blessed artifacts.
+                </p>
+</div>
+</div>
+</div>
+</article>
+<!-- 1974-1977: From Superstition to Cosmology -->
+<article class="timeline-node relative pl-10 md:pl-20 group transition-all duration-300" data-era="civilrights" data-paper="carolina" data-theme="cosmology">
+<div class="absolute left-2 md:left-6 top-3 w-5 h-5 rounded-full bg-surface-container-lowest border-4 border-primary flex items-center justify-center -translate-x-1/2 group-hover:scale-125 transition-transform"></div>
+<div class="bg-surface-container-high rounded-t px-space-md py-space-xs flex flex-wrap items-center justify-between gap-space-xs border-b border-outline-variant/30">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm">
+<span class="font-headline-sm text-headline-sm font-serif text-primary">1974–1977</span>
+<span class="text-secondary">•</span>
+<span class="font-bold text-on-surface">The Carolina Times &amp; The Carolinian</span>
+<span class="text-on-surface-variant">(Raleigh &amp; Durham, NC)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="bg-primary text-on-primary px-space-xs py-0.5 rounded text-label-sm font-label-sm font-semibold">Epistemological Shift</span>
+<span class="bg-surface-container-lowest text-secondary px-space-xs py-0.5 rounded text-label-sm font-label-sm">NC-CAR-77-EPI</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-md md:p-space-lg rounded-b shadow-sm hover:shadow-md transition-shadow">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-space-xs hover:text-primary transition-colors cursor-pointer card-title" onclick="openArchivalDrawer('node-1974')">
+              From Superstition to Cosmology: Rev. Cousin &amp; Dr. Faheem Ashanti
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+              A profound epistemological revolution marked the final decade of the century-long archive. AME Bishop Philip Cousin published an open pastoral thesis reframing traditional folk healing as legitimate ancestral cosmology rather than pagan ignorance. Simultaneously, clinical psychologist Dr. Faheem Ashanti launched his 8-part “Black Mind Rhythm” column in the Carolinian, articulating root medicine as a heroic system of West African psycho-spiritual resistance against plantation enslavement and psychiatric alienation.
+            </p>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-md bg-surface-container p-space-md rounded">
+<div class="md:col-span-5 h-44 rounded bg-surface-dim overflow-hidden">
+<img class="w-full h-full object-cover grayscale contrast-125" data-alt="Black and white photographic print from 1976 showing Dr. Faheem Ashanti lecturing at a North Carolina university lectern with an African diasporic botanical diagram chalkboard behind him, surrounded by scholars and activist broadsheet reprints." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoSb9HYcw5BxVdvtzku0crhdSwrDWvXhJeQW3TFUHCZlprQrBhl9WmcQ2BNal1AGZhknF7f4lXLQaONbLnb38DorvjEEWXLat7Oqg6UacjmXZoh_3AfvFcN5KTeA3hONkFaJc3gBr9aRBfyU_kAje62Mm55V74dcFE-JP0P24FPoh1QAnL3PYwQLm3sJg-3XznUfLMoYsRE65B2-b1HEn46M4EcDpN1nSAoMhQmRI"/>
+</div>
+<div class="md:col-span-7 flex flex-col justify-between">
+<div>
+<span class="font-label-sm text-label-sm uppercase font-bold text-primary">“Black Mind Rhythm” Part IV • Sept 1976</span>
+<p class="font-body-sm text-body-sm text-on-surface italic mt-1">
+                    “The conjure bag was not superstition; it was a mobile herbal pharmacy and a cipher of psychological sovereignty when western medicine treated Black bodies as chattel and clinical test subjects.”
+                  </p>
+</div>
+<div class="mt-space-xs flex justify-end">
+<button class="text-primary hover:text-primary-container text-label-sm font-label-sm font-semibold flex items-center gap-1" onclick="openArchivalDrawer('node-1974')" type="button">
+                    Examine Series Concordance →
+                  </button>
+</div>
+</div>
+</div>
+</div>
+</article>
+</div>
+<!-- Right Column: Marginalia Dossier, Analytical Sparklines & Metadata Ledger (4 Columns) -->
+<aside class="lg:col-span-4 flex flex-col space-y-space-lg">
+<!-- Curatorial Overview Card -->
+<div class="bg-surface-container-high p-space-lg rounded-lg shadow-sm">
+<div class="flex items-center gap-space-xs mb-space-xs text-primary">
+<span class="material-symbols-outlined text-[20px]">biotech</span>
+<span class="font-label-sm text-label-sm uppercase font-bold tracking-wider">Methodological Docket</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs font-serif">
+            The Double-Voiced Press
+          </h3>
+<p class="font-body-sm text-body-sm text-secondary mb-space-md leading-relaxed">
+            The historical Black press maintained an acute structural paradox: editorial boards championed bourgeois Victorian uplift and biomedical modernization, while the classified columns functioned as the commercial lifeblood of urban spiritual workers, herbal apothecaries, and ancestral mediums.
+          </p>
+<!-- Distribution Chart: Thematic Shift Across 10 Decades -->
+<div class="bg-surface-container-lowest p-space-md rounded">
+<span class="font-label-sm text-label-sm uppercase text-on-secondary-container font-semibold block mb-space-xs">
+              Corpus Frequency (1876–1977)
+            </span>
+<!-- Inline SVG Chart: Shifting Terminology Curve -->
+<svg class="w-full h-24 text-primary" fill="none" preserveaspectratio="none" viewbox="0 0 300 100">
+<!-- Grid hairline guides -->
+<line stroke="currentColor" stroke-dasharray="2 2" stroke-opacity="0.1" x1="0" x2="300" y1="25" y2="25"></line>
+<line stroke="currentColor" stroke-dasharray="2 2" stroke-opacity="0.1" x1="0" x2="300" y1="50" y2="50"></line>
+<line stroke="currentColor" stroke-dasharray="2 2" stroke-opacity="0.1" x1="0" x2="300" y1="75" y2="75"></line>
+<!-- Curve 1: Classified Ad Volume (Peaks in 1920s-1930s) -->
+<path d="M 0 80 Q 75 10, 150 40 T 300 85" fill="none" stroke="currentColor" stroke-width="2"></path>
+<!-- Curve 2: Police Recorder / Malpractice Reports (Peaks 1948) -->
+<path d="M 0 95 Q 100 90, 200 15 T 300 90" fill="none" stroke="#ba1a1a" stroke-dasharray="4 2" stroke-width="2"></path>
+<!-- Curve 3: Academic / Cosmology Vindication (Surges 1970s) -->
+<path d="M 0 98 Q 150 95, 240 80 T 300 20" fill="none" stroke="#ba9962" stroke-width="2"></path>
+</svg>
+<div class="flex items-center justify-between text-[10px] font-mono text-secondary pt-1">
+<span>1876</span>
+<span>1925</span>
+<span>1948</span>
+<span>1977</span>
+</div>
+<div class="mt-2 flex flex-wrap gap-2 text-[10px] font-label-sm">
+<span class="flex items-center gap-1"><span class="w-2 h-0.5 bg-primary"></span> Commercial Ads</span>
+<span class="flex items-center gap-1"><span class="w-2 h-0.5 bg-error"></span> Malpractice Trials</span>
+<span class="flex items-center gap-1"><span class="w-2 h-0.5 bg-on-tertiary-container"></span> Cosmology Framing</span>
+</div>
+</div>
+</div>
+<!-- Archival Geographic Repository Map Callout -->
+<div class="bg-surface-container p-space-md rounded-lg shadow-sm">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-sm text-label-sm uppercase font-bold text-primary">Microform Provenance</span>
+<span class="bg-surface-container-highest px-space-xs py-0.5 rounded text-label-sm font-label-sm text-secondary">4 States</span>
+</div>
+<div class="w-full h-44 bg-cover bg-center rounded relative overflow-hidden mb-space-sm shadow-inner" data-alt="A vintage regional map showing historical archival holdings across Savannah Georgia, Columbia South Carolina, Richmond Virginia, and Durham North Carolina with sepia tones and cartographic ink line boundaries." data-location="Savannah, Georgia" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCG2XjJIhZOcJ7qP3DRHFLzSStBknCHjZHhfB1cfAoKs9LJVAsHygoWLPq2jcolo2dLvEr1HuR86L9hNTaN1Ern8AaLUkbmAQ7Dx9Vew2luxJA_5kc1h1ERRmuQiMak-Ae86MDwrOGyyfuQsT0LwsmBmlzxfypeO7sto4FiRD6RkxUUPcenLblNf1CIdmwJNH8AUVhBLnbpOi2dlQUxSW092LQPmwCkTkf9oa25EV4')">
+<div class="absolute inset-0 bg-primary/20 backdrop-brightness-90"></div>
+<div class="absolute bottom-2 left-2 bg-surface/90 backdrop-blur-sm px-2 py-1 rounded text-label-sm font-label-sm text-on-surface">
+              Primary Corpus Hub: Chatham County, GA
+            </div>
+</div>
+<ul class="text-body-sm font-body-sm space-y-1 text-secondary">
+<li class="flex justify-between"><span>Savannah Tribune (GA):</span> <strong class="text-on-surface">712 reels</strong></li>
+<li class="flex justify-between"><span>Atlanta Daily World (GA):</span> <strong class="text-on-surface">608 reels</strong></li>
+<li class="flex justify-between"><span>Richmond Planet (VA):</span> <strong class="text-on-surface">395 reels</strong></li>
+<li class="flex justify-between"><span>Carolina Times (NC):</span> <strong class="text-on-surface">310 reels</strong></li>
+<li class="flex justify-between"><span>Palmetto Leader (SC):</span> <strong class="text-on-surface">240 reels</strong></li>
+</ul>
+</div>
+<!-- Scholarly Citation & Export Widget -->
+<div class="bg-surface-container-low p-space-md rounded-lg shadow-sm border border-outline-variant/30">
+<div class="flex items-center gap-space-xs text-primary mb-space-xs">
+<span class="material-symbols-outlined text-[18px]">format_quote</span>
+<span class="font-label-sm text-label-sm uppercase font-bold tracking-wider">Citation Protocol</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-mono bg-surface p-space-sm rounded border border-outline-variant/20 mb-space-sm select-all">
+            The Southern Press Archival Review. “Chronology of Contradiction: 101 Years Across the Southern Black Press (1876–1977).” Digital Monograph Series IV, DOI: 10.1086/spar.2024.04.
+          </p>
+<div class="flex items-center gap-space-xs">
+<button class="w-full bg-primary text-on-primary hover:bg-primary-container px-space-sm py-1.5 rounded text-label-sm font-label-sm uppercase font-semibold transition-colors flex items-center justify-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">download</span> Export BibTeX / Zotero
+            </button>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Interactive Facsimile Milestone Inspector Modal Drawer (Hidden by default, opened via JS) -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/60 backdrop-blur-sm hidden flex justify-end transition-opacity duration-300" id="archival-drawer">
+<!-- Click backdrop to dismiss -->
+<div class="absolute inset-0" onclick="closeArchivalDrawer()"></div>
+<!-- Right-Hand Sliding Dossier Sheet -->
+<div class="relative w-full max-w-2xl bg-surface h-full shadow-2xl overflow-y-auto flex flex-col z-10">
+<!-- Modal Header -->
+<div class="sticky top-0 bg-surface-container-high px-space-md py-space-sm border-b border-outline-variant/40 flex items-center justify-between z-20">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[22px]">find_in_page</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-bold text-on-surface">Archival Evidence Inspector</span>
+</div>
+<button class="p-1 rounded hover:bg-surface-variant text-on-surface transition-colors" onclick="closeArchivalDrawer()" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Modal Dynamic Body Content -->
+<div class="p-space-lg flex flex-col gap-space-md" id="drawer-content">
+<!-- Content will be injected dynamically by JS below -->
+<div class="text-center py-12 text-secondary">Loading micrographic docket...</div>
+</div>
+<!-- Modal Footer -->
+<div class="sticky bottom-0 bg-surface-container-high px-space-md py-space-sm border-t border-outline-variant/40 flex items-center justify-between mt-auto">
+<span class="font-label-sm text-label-sm text-secondary">Library of Congress Chronicling America Mirror</span>
+<button class="px-space-md py-1 bg-primary text-on-primary rounded text-label-sm font-label-sm uppercase font-semibold" onclick="closeArchivalDrawer()" type="button">
+          Dismiss Dossier
+        </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Client-side Interactive Filter & Inspector Script -->
+<script>
+  // Archival Record Dataset for Drawer Inspection
+  const ARCHIVAL_DOSSIER = {
+    'node-1886': {
+      year: '1886–1887',
+      paper: 'The Savannah Tribune (Savannah, GA)',
+      title: 'The "Queen & Star Fortune Teller" & Madame A. A. Smith on Price Street',
+      locNumber: 'LCCN sn84025811 / Roll #0029-ST',
+      theme: 'Commercial Classified Advertising & Spiritual Divination',
+      fullTranscript: `MADAME A. A. SMITH — The celebrated Queen and Star Clairvoyant, late of Price Street, can be consulted daily at her residence. She can reveal your entire life, reuniting separated husbands and wives, restoring lost affections, and disclosing lucky policy numbers guaranteed to take effect within three suns. Her powers are inherited from ancestral lines and are a direct gift from the Almighty God. All consultations strictly confidential. Office hours: 9 A.M. to 9 P.M. Sundays included.`,
+      editorialNotes: `This advertisement demonstrates the coexistence of folk divination with church notices in early Reconstruction broadsheets. Madame Smith claimed divine sanction ('a gift from the Almighty') to legitimize her practice against accusations of witchcraft or vagrancy. Significantly, this classified ran immediately below announcements for the West Broad Street Baptist Sunday School picnic.`,
+      imagePrompt: `A high-contrast sepia scan of an authentic 1887 Savannah Tribune newsprint column. Old Victorian woodcut display typography advertises Madame A. A. Smith, Clairvoyant and Palm Reader on Price Street, alongside weathered typographic notices for St. Philip AME Church, aged paper fibers and slight ink bleed.`
+    },
+    'node-1893': {
+      year: '1893',
+      paper: 'The Savannah Tribune (Ogeechee Basin, GA)',
+      title: "Scipio's Columns & The Voodoo Man on the Ogeechee",
+      locNumber: 'LCCN sn84025811 / DigitalNC #ST-1893-V',
+      theme: 'Public Health vs. Root Medicine Debates',
+      fullTranscript: `SCIPIO'S DISPATCH: 'Our colored citizenry boasts of its academy graduates and fraternal endowments, yet let an epidemic of swamp ague take hold of the Ogeechee lowlands, and who do they summon? Not Dr. McKane, who spent four arduous years at Meharry Medical College, but an illiterate conjure man from the rice marshes who charges ten silver dollars for a dried bullfrog skin stuffed with graveyard dust and copper tacks! How long shall enlightened Negroes countenance this heathen nonsense?'`,
+      editorialNotes: `Written under the pseudonym 'Scipio', these essays highlighted the class tension between the aspiring urban Black elite and rural coastal folk medicine. Despite Scipio's condemnation, historical records reveal that white physicians frequently refused to enter rural cabins during yellow fever and ague seasons, leaving root doctors as the sole medical responders.`,
+      imagePrompt: `Historical newspaper masthead and broadsheet column from 1893 Savannah Tribune with dense text typography under the editorial banner 'Observations from Scipio on the Ogeechee Basin'. Weathered rag paper, ink specks, and late 19th-century typeface.`
+    },
+    'node-1913': {
+      year: '1913–1915',
+      paper: 'Savannah Tribune & South Carolina Coast',
+      title: 'The Tetanus Trials & The 100 Deaths Charge',
+      locNumber: 'Chatham Health Board Records / Ref: GA-MED-1914',
+      theme: 'Public Health vs. Midwifery and Conjure',
+      fullTranscript: `DR. W. F. BRUNNER'S REPORT: 'I charge before this municipal council that upwards of one hundred infant deaths from infantile lockjaw (tetanus neonatorum) have occurred in this county within twelve months owing directly to old women and conjure practitioners applying soot from woodstoves and spider cobwebs to newly severed umbilical cords. This medieval practice must be criminalized by municipal ordinance.'`,
+      editorialNotes: `The '100 Deaths' charge launched a decade-long crusade against traditional granny midwives and conjure practitioners in coastal Georgia and South Carolina. Black community leaders defended midwives from blanket criminalization while organizing red-cross certified rural nursing brigades to provide sterile clamps and carbolic solution.`,
+      imagePrompt: `An archival public health dossier from 1914 with official municipal rubber stamp, typewritten mortality statistics from Savannah, Georgia, and newspaper clippings regarding infantile lockjaw investigations.`
+    },
+    'node-1923': {
+      year: '1923–1926',
+      paper: 'The Palmetto Leader & Savannah Tribune (Columbia, SC)',
+      title: 'The Banned Ads Paradox: Madame Sarah Palmist Notices',
+      locNumber: 'LCCN sn85038487 / Microform Vol II',
+      theme: 'Commercial Hypocrisy & Circulation Economics',
+      fullTranscript: `PALMETTO LEADER EDITORIAL (JULY 14, 1923): 'Henceforth, this publication shall refuse all advertising matter concerning occult charm rings, lucky incense, graveyard oil, or fortune-telling mediums. We exist to uplift our people in Christian rectitude.'\n\n[SUBSEQUENT AUDIT FINDING]: Across the following 23 issues, two-column advertisements for 'Madame Sarah, Famous Beaufort Palmist & Spiritual Guide' ran on pages 4 and 6, guaranteeing to solve domestic heartbreak and reveal winning numbers.`,
+      editorialNotes: `Economic audits of the Palmetto Leader reveal why the editorial ban failed: classified advertising from spiritual practitioners provided reliable, weekly cash-in-advance payments during post-WWI agricultural recessions when cotton prices collapsed.`,
+      imagePrompt: `Vintage 1923 newspaper page split into two sections: an earnest editorial sermon on the left against occult superstitions, contrasted with an ornate display ad on the right promoting Madame Sarah, Palmist of Beaufort, on aged fibrous newsprint.`
+    },
+    'node-1927': {
+      year: '1927–1928',
+      paper: 'The Richmond Planet (Richmond, VA)',
+      title: 'The Battle of Fifth Street Baptist: Morris vs. Becton',
+      locNumber: 'LCCN sn84025841 / Roll #2810',
+      theme: 'Pulpit vs. Mediumship',
+      fullTranscript: `REV. CHARLES S. MORRIS: 'Sister Josephine Becton is dragging the souls of our young people into the pits of eternal torment! She charges seventy-five cents to hear tin trumpets rattle in dark parlors on Leigh Street and calls it the Holy Spirit!'\n\nJOHN MITCHELL JR. (EDITOR, RICHMOND PLANET): 'We visited Sister Becton's parlor. We observed neither alcohol nor witchcraft, but quiet prayer, ancestral veneration, and scientific trance mediumship. The church has no monopoly on communion with the departed.'`,
+      editorialNotes: `John Mitchell Jr.'s willingness to defend spiritualist mediums against dominant Baptist orthodoxy demonstrated the Richmond Planet's independent investigative tradition and the growing popularity of Spiritualist churches among Northern and Southern urban migrants.`,
+      imagePrompt: `Wood engraving illustration and grainy newsprint portrait of Sister Josephine Becton, dressed in 1920s high collar dress holding a spirit trumpet, flanked by bold 1927 Richmond Planet headline 'Necromancy or Holy Spiritualism?' with aged ink grain and vintage typography.`
+    },
+    'node-1940': {
+      year: '1940–1941',
+      paper: 'The Palmetto Leader & Savannah Tribune',
+      title: 'Blanch Sowell & The Gammon TB Monograph',
+      locNumber: 'Gammon Theological Seminary Prize Essay Series #40',
+      theme: 'Tuberculosis, Stigma, and Folk Remedies',
+      fullTranscript: `FIELD LOG OF NURSE BLANCH SOWELL: 'In Marion County, the families hide consumption symptoms because diagnosis means being sent away to the state sanatorium where colored patients receive inferior quarters. Instead, they seek 'Doc' Moseley, who prescribes wearing a nutmeg on a red string and drinking boiled silver coins. By the time I locate the patient, cavitary tuberculosis has progressed beyond therapeutic intervention.'`,
+      editorialNotes: `The paper highlights how Jim Crow medical segregation directly fostered reliance on conjure: segregated sanatoriums had fewer beds, poorer nutrition, and high mortality rates, making folk healers a rational, community-grounded alternative in the eyes of afflicted families.`,
+      imagePrompt: `Archival photographs of public health nurse Blanch Sowell standing near a rural clinic car in 1940 South Carolina, paired with typed Gammon Seminary prize monograph pages with handwritten marginalia notes.`
+    },
+    'node-1948': {
+      year: '1948',
+      paper: 'Atlanta Daily World (Fulton County, GA)',
+      title: 'The Alma Clark Malpractice Trials & Atlanta Speaks Forum',
+      locNumber: 'LCCN sn83045610 / Case #48-CRIM-16',
+      theme: 'Criminal Courts & The Classified Revenue Crisis',
+      fullTranscript: `POLICE RECORDER REPORT: Alma Clark, aged 34, died of uremic poisoning after 'Dr.' James Ford and Bishop Crockett administered turpentine enemas and charged $350 for astrological charms to remove a 'graveyard spell.' When Judge Luke Arnold sentenced Ford to a $1,000 fine, Ford casually produced ten one-hundred dollar bills from his trousers pocket.\n\nC.A. SCOTT'S FRONT-PAGE EDITORIAL: 'Mister John Q. Public: Can the Atlanta Daily World justify collecting advertising revenue from these voodoo vultures while our daughters die of neglected disease? Tell us your verdict.'`,
+      editorialNotes: `This monumental 16-part front-page campaign marked the definitive institutional turning point in the southern Black press. Readers voted overwhelmingly in letters to ban root doctor advertisements, leading to a permanent purge of clairvoyant classifieds in the Atlanta Daily World.`,
+      imagePrompt: `A microform facsimile of an authentic 1948 Atlanta Daily World front page with bold banner headline 'FAKIR GIVEN $1000 FINE IN WOMAN'S DEATH', vintage mugshot photos of the defendants, and column layout.`
+    },
+    'node-1957': {
+      year: '1957',
+      paper: 'The Carolina Times (Durham, NC)',
+      title: 'H. Albert Smith\'s "Life Is Like That" Crusade',
+      locNumber: 'LCCN sn83045120 / CT-NC-1957-H',
+      theme: 'Religious Racketeers & Postal Fraud',
+      fullTranscript: `REV. H. ALBERT SMITH: 'Our people are being bled white by holy wolves dressed in sheepskins. They advertise 'consecrated prayer cloths guaranteed to heal cancer' and 'miracle blessing sand' for five dollars a pouch. They operate out of post office boxes in Chicago, Atlanta, and Durham. These are not ministers; they are religious racketeers preying upon poor tobacco workers and domestics!'`,
+      editorialNotes: `Rev. Smith's campaign signaled an era where mail-order folk magic collided with federal postal inspectors. His articles prompted postal fraud investigations that shut down major interstate distributors of manufactured lucky goods.`,
+      imagePrompt: `1957 Carolina Times newspaper clipping of Rev. H. Albert Smith's syndicated column 'Life Is Like That' with an illustration of a postal fraud warning and mail-order lucky charm catalogue snippet.`
+    },
+    'node-1974': {
+      year: '1974–1977',
+      paper: 'The Carolina Times & The Carolinian (NC)',
+      title: 'From Superstition to Cosmology: Rev. Cousin & Dr. Faheem Ashanti',
+      locNumber: 'LCCN sn84025841 / NC-CAR-77-EPI',
+      theme: 'Epistemological Revaluation & Black Psychology',
+      fullTranscript: `DR. FAHEEM ASHANTI: 'The African diaspora retained in its root doctors and herb women a sophisticated psycho-spiritual technology. When colonial medicine declared the slave subhuman and psychiatry classified rebellion as 'drapetomania,' the conjure person reminded the sufferer of an older, uncolonized metaphysical cosmos. We must cease calling our ancestral wisdom 'voodoo superstition' and recognize it as psychological resistance.'`,
+      editorialNotes: `This final era in the timeline reflects the emergence of Black Studies and African Diasporic scholarship. Root work was no longer framed as criminal charlatanism or embarrassing backwardness, but as a vital archive of resistance and botanical knowledge.`,
+      imagePrompt: `Black and white photographic print from 1976 showing Dr. Faheem Ashanti lecturing at a North Carolina university lectern with an African diasporic botanical diagram chalkboard behind him, surrounded by scholars and activist broadsheet reprints.`
+    }
+  };
+
+  // Drawer Handler Functions
+  function openArchivalDrawer(nodeId) {
+    const data = ARCHIVAL_DOSSIER[nodeId];
+    if (!data) return;
+
+    const drawer = document.getElementById('archival-drawer');
+    const content = document.getElementById('drawer-content');
+
+    content.innerHTML = `
+      <div class="border-b border-outline-variant/30 pb-space-sm">
+        <div class="flex items-center gap-space-xs mb-1">
+          <span class="bg-primary text-on-primary px-space-xs py-0.5 rounded text-label-sm font-label-sm uppercase font-bold">${data.year}</span>
+          <span class="text-on-surface-variant font-label-sm text-label-sm">${data.paper}</span>
+        </div>
+        <h2 class="font-headline-lg text-headline-lg text-primary font-serif leading-tight mb-2">${data.title}</h2>
+        <div class="flex flex-wrap items-center gap-2 text-label-sm font-label-sm text-secondary">
+          <span class="bg-surface-container px-2 py-0.5 rounded font-mono">${data.locNumber}</span>
+          <span>&bull;</span>
+          <span class="text-on-secondary-container font-semibold">${data.theme}</span>
+        </div>
+      </div>
+
+      <div class="relative bg-surface-dim rounded-lg overflow-hidden h-64 border border-outline-variant/40">
+        <img src="placeholder" data-alt="${data.imagePrompt}" class="w-full h-full object-cover grayscale contrast-125" />
+        <div class="absolute bottom-2 left-2 bg-inverse-surface/85 text-inverse-on-surface text-label-sm font-label-sm px-2 py-1 rounded">
+          Facsimile Call Number: ${data.locNumber}
+        </div>
+      </div>
+
+      <div>
+        <span class="font-label-sm text-label-sm uppercase font-bold text-primary block mb-1">Authentic TEI-XML Transcription</span>
+        <div class="bg-surface-container p-space-md rounded border border-outline-variant/20 font-body-sm text-body-sm text-on-surface whitespace-pre-line leading-relaxed font-serif">
+          ${data.fullTranscript}
+        </div>
+      </div>
+
+      <div>
+        <span class="font-label-sm text-label-sm uppercase font-bold text-secondary block mb-1">Curatorial &amp; Methodological Commentary</span>
+        <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          ${data.editorialNotes}
+        </p>
+      </div>
+
+      <div class="bg-surface-container-low p-space-sm rounded border border-outline-variant/20 flex items-center justify-between">
+        <span class="text-label-sm font-label-sm text-secondary font-mono">IIIF Manifest: spar.unc.edu/manifest/${nodeId}.json</span>
+        <button class="text-label-sm font-label-sm text-primary font-bold hover:underline flex items-center gap-1">
+          <span class="material-symbols-outlined text-[14px]">open_in_new</span> IIIF Viewer
+        </button>
+      </div>
+    `;
+
+    drawer.classList.remove('hidden');
+    document.body.classList.add('overflow-hidden');
+  }
+
+  function closeArchivalDrawer() {
+    const drawer = document.getElementById('archival-drawer');
+    drawer.classList.add('hidden');
+    document.body.classList.remove('overflow-hidden');
+  }
+
+  // Multi-Filter Logic
+  document.addEventListener('DOMContentLoaded', () => {
+    let currentEra = 'all';
+    let currentPaper = 'all';
+    let currentTheme = 'all';
+
+    const timelineNodes = document.querySelectorAll('.timeline-node');
+
+    function filterTimeline() {
+      timelineNodes.forEach(node => {
+        const matchEra = (currentEra === 'all' || node.getAttribute('data-era') === currentEra);
+        const matchPaper = (currentPaper === 'all' || node.getAttribute('data-paper') === currentPaper);
+        const matchTheme = (currentTheme === 'all' || node.getAttribute('data-theme') === currentTheme);
+
+        if (matchEra && matchPaper && matchTheme) {
+          node.style.display = 'block';
+        } else {
+          node.style.display = 'none';
+        }
+      });
+    }
+
+    // Era Buttons
+    document.querySelectorAll('.era-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.era-btn').forEach(b => {
+          b.classList.remove('bg-primary', 'text-on-primary');
+          b.classList.add('bg-surface-container-high', 'text-on-surface');
+        });
+        btn.classList.add('bg-primary', 'text-on-primary');
+        btn.classList.remove('bg-surface-container-high', 'text-on-surface');
+        currentEra = btn.getAttribute('data-era');
+        filterTimeline();
+      });
+    });
+
+    // Paper Buttons
+    document.querySelectorAll('.paper-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.paper-btn').forEach(b => {
+          b.classList.remove('bg-primary', 'text-on-primary');
+          b.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+        });
+        btn.classList.add('bg-primary', 'text-on-primary');
+        btn.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+        currentPaper = btn.getAttribute('data-paper');
+        filterTimeline();
+      });
+    });
+
+    // Theme Buttons
+    document.querySelectorAll('.theme-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.theme-btn').forEach(b => {
+          b.classList.remove('bg-secondary-container', 'text-on-secondary-fixed');
+          b.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+        });
+        btn.classList.add('bg-secondary-container', 'text-on-secondary-fixed');
+        btn.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+        currentTheme = btn.getAttribute('data-theme');
+        filterTimeline();
+      });
+    });
+
+    // Microform / OCR Quick Filters
+    let filterImagesActive = false;
+    document.getElementById('btn-toggle-images').addEventListener('click', function() {
+      filterImagesActive = !filterImagesActive;
+      this.classList.toggle('bg-primary');
+      this.classList.toggle('text-on-primary');
+    });
+
+    let filterOcrActive = false;
+    document.getElementById('btn-toggle-ocr').addEventListener('click', function() {
+      filterOcrActive = !filterOcrActive;
+      this.classList.toggle('bg-primary');
+      this.classList.toggle('text-on-primary');
+    });
+  });
+</script></main><footer class="w-full bg-surface-container-low mt-space-xl shadow-[0_-1px_6px_rgba(0,0,0,0.02)]"><div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl"><div class="grid grid-cols-1 md:grid-cols-4 gap-gutter mb-space-xl"><div class="md:col-span-2 flex flex-col gap-space-sm"><span class="font-headline-sm text-headline-sm text-primary">The Southern Press Archival Review</span><p class="font-body-sm text-body-sm text-on-surface-variant max-w-xl">A peer-reviewed digital humanities publishing collective and facsimile corpus documenting the historical Black broadsheet, independent press, and rural regional periodicals across the American South from Reconstruction to the post-Civil Rights era.</p><div class="flex flex-wrap items-center gap-space-md pt-space-xs text-on-surface-variant"><span class="font-label-sm text-label-sm uppercase tracking-wider">ISSN 2837-194X (Online)</span><span class="font-label-sm text-label-sm uppercase tracking-wider">•</span><span class="font-label-sm text-label-sm uppercase tracking-wider">LCCN 2023-948110</span></div></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider">Archival Provenance</span><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><li>Library of Congress Rare Book Div.</li><li>DigitalNC Newspaper Project</li><li>Moorland-Spingarn Research Center</li><li>Southern Historical Collection (SHC)</li><li>Microfilm Master Negative Archive</li></ul></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider">Scholarly Access</span><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><li>TEI-XML Transcriptions</li><li>METS/ALTO OCR Datasets</li><li>IIIF Image Manifests</li><li>Zotero / BibTeX Feeds</li><li>Peer Review Protocol</li></ul></div></div><div class="pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-md text-on-surface-variant"><p class="font-label-sm text-label-sm">© 2024 The Southern Press Archival Review. Open access publication licensed under Creative Commons Attribution-NonCommercial 4.0 International (CC-BY-NC 4.0).</p><div class="flex items-center gap-space-md"><span class="font-label-sm text-label-sm uppercase">Persistent DOI: 10.1086/spar.2024.04</span><span class="font-label-sm text-label-sm uppercase">UNC Chapel Hill • Howard Univ. Press</span></div></div></div></footer></body></html>

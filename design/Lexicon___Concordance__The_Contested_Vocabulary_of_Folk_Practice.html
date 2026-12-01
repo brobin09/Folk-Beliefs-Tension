@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&amp;family=Literata:ital,opsz,wght@0,7..72,300..700;1,7..72,300..700&amp;family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-tertiary-fixed-variant": "#5b4314", "on-background": "#1c1c18", "on-error-container": "#93000a", "background": "#fcf9f3", "surface-variant": "#e5e2dc", "inverse-surface": "#31312d", "primary-fixed": "#ffd9dd", "on-primary-container": "#ed7b90", "surface-container-low": "#f6f3ed", "on-tertiary-fixed": "#271900", "surface-container-high": "#ebe8e2", "tertiary-container": "#473104", "surface-container-highest": "#e5e2dc", "on-tertiary-container": "#ba9962", "primary": "#480017", "error-container": "#ffdad6", "surface": "#fcf9f3", "error": "#ba1a1a", "surface-container": "#f0eee8", "inverse-primary": "#ffb2bd", "on-secondary-container": "#666461", "on-primary-fixed-variant": "#7f263c", "on-secondary-fixed": "#1c1b19", "surface-dim": "#dcdad4", "outline-variant": "#dbc0c3", "on-secondary-fixed-variant": "#484644", "primary-fixed-dim": "#ffb2bd", "inverse-on-surface": "#f3f0ea", "on-surface-variant": "#554244", "on-primary": "#ffffff", "surface-tint": "#9e3d53", "outline": "#887274", "tertiary-fixed": "#ffdeaa", "surface-container-lowest": "#ffffff", "secondary-fixed-dim": "#cac6c2", "on-secondary": "#ffffff", "on-error": "#ffffff", "secondary-fixed": "#e6e2de", "primary-container": "#68132b", "surface-bright": "#fcf9f3", "on-primary-fixed": "#400014", "tertiary-fixed-dim": "#e5c187", "secondary": "#605e5b", "on-surface": "#1c1c18", "tertiary": "#2d1d00", "on-tertiary": "#ffffff", "secondary-container": "#e6e2de" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xl": "3rem", "gutter-desktop": "2.5rem", "margin": "1.25rem", "margin-tablet": "2.5rem", "gutter": "1.5rem", "space-xs": "0.25rem", "space-md": "1rem", "margin-desktop": "4rem", "space-sm": "0.5rem", "space-lg": "1.75rem" }, "fontFamily": { "display-md": [ "Newsreader" ], "headline-md": [ "Newsreader" ], "label-md": [ "DM Sans" ], "headline-lg": [ "Newsreader" ], "body-lg": [ "Literata" ], "body-sm": [ "Literata" ], "display-lg-mobile": [ "Newsreader" ], "display-md-mobile": [ "Newsreader" ], "label-lg": [ "DM Sans" ], "label-sm": [ "DM Sans" ], "headline-sm": [ "Newsreader" ], "body-md": [ "Literata" ], "display-lg": [ "Newsreader" ] }, "fontSize": { "display-md": [ "44px", { "lineHeight": "52px", "letterSpacing": "-0.015em", "fontWeight": "400" } ], "headline-md": [ "24px", { "lineHeight": "32px", "letterSpacing": "-0.005em", "fontWeight": "500" } ], "label-md": [ "11px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500" } ], "headline-lg": [ "32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "body-lg": [ "20px", { "lineHeight": "34px", "letterSpacing": "-0.005em", "fontWeight": "400" } ], "body-sm": [ "14px", { "lineHeight": "22px", "fontWeight": "400" } ], "display-lg-mobile": [ "38px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "400" } ], "display-md-mobile": [ "32px", { "lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "label-lg": [ "13px", { "lineHeight": "18px", "letterSpacing": "0.08em", "fontWeight": "600" } ], "label-sm": [ "10px", { "lineHeight": "14px", "letterSpacing": "0.12em", "fontWeight": "500" } ], "headline-sm": [ "20px", { "lineHeight": "28px", "fontWeight": "600" } ], "body-md": [ "17px", { "lineHeight": "28px", "fontWeight": "400" } ], "display-lg": [ "56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400" } ] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/95 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md"><span class="material-symbols-outlined text-primary text-[28px]">menu_book</span><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight">The Southern Press Archival Review</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase">A Scholarly Digital Monograph • Series IV</span></div></div><nav class="hidden xl:flex items-center gap-space-sm" data-active-classes="bg-primary-container text-on-primary font-semibold"><a class="px-space-sm py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors uppercase" data-path="monograph-essay" href="#">The Monograph Essay</a><a class="px-space-sm py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors uppercase" data-path="facsimile-explorer" href="#">Facsimile &amp; Microfilm Explorer</a><a class="px-space-sm py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors uppercase" data-path="interactive-timeline" href="#">Interactive Timeline (1876–1977)</a><a aria-current="page" class="px-space-sm py-space-xs transition-colors uppercase bg-primary-container text-on-primary font-semibold" data-path="lexicon-concordance" href="#">Lexicon &amp; Semantic Concordance</a><a class="px-space-sm py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors uppercase" data-path="editorial-board-methodology" href="#">Editorial Board &amp; Methodology</a></nav><div class="flex items-center gap-space-sm"><div class="hidden sm:flex items-center bg-surface-container-high rounded p-space-xs"><button class="px-space-xs py-space-xs font-label-sm text-label-sm text-on-surface hover:text-primary transition-colors uppercase font-medium" title="Serif Font Mode" type="button">Serif</button><span class="text-secondary/40 font-label-sm text-label-sm">/</span><button class="px-space-xs py-space-xs font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors uppercase" title="Sans-Serif Font Mode" type="button">Sans</button></div><div class="hidden sm:flex items-center bg-surface-container-high rounded p-space-xs"><button class="px-space-xs py-space-xs font-label-sm text-label-sm text-on-surface hover:text-primary transition-colors uppercase font-medium" title="Day Reading Theme" type="button">Day</button><span class="text-secondary/40 font-label-sm text-label-sm">/</span><button class="px-space-xs py-space-xs font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors uppercase" title="Sepia Reading Theme" type="button">Sepia</button></div><button aria-label="Search Archives" class="p-space-xs text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center" type="button"><span class="material-symbols-outlined text-[20px]">search</span></button><button class="hidden md:flex items-center gap-space-xs bg-primary text-on-primary hover:bg-primary-container transition-colors px-space-md py-space-xs rounded" type="button"><span class="material-symbols-outlined text-[16px]">format_quote</span><span class="font-label-sm text-label-sm uppercase tracking-wider">Cite / Export</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Archival Register & Monograph Title Strip -->
+<section class="w-full bg-surface-container-low py-space-xl">
+<div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex flex-col gap-space-lg">
+<!-- Archival Metadata Ledger Strip -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pb-space-xs text-on-surface-variant">
+<div class="flex items-center gap-space-sm">
+<span class="px-space-xs py-0.5 bg-primary-container text-on-primary font-label-sm text-label-sm uppercase tracking-widest">Digital Concordance VI.B</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Series IV: Discourse &amp; Print Culture</span>
+</div>
+<div class="flex items-center gap-space-md text-secondary">
+<span class="font-label-sm text-label-sm">Collation Date: Nov 1977 [Rev. 2024]</span>
+<span class="font-label-sm text-label-sm">•</span>
+<span class="font-label-sm text-label-sm">TEI Corpus Ref: #US-SE-RELCONJ-1876-1977</span>
+</div>
+</div>
+<!-- Main Section Header -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-end">
+<div class="lg:col-span-8 flex flex-col gap-space-sm">
+<span class="font-label-lg text-label-lg text-primary tracking-widest uppercase">The Controlled Vocabulary of the Supernatural</span>
+<h1 class="font-display-lg text-display-lg text-primary leading-tight">
+            Lexicon &amp; Concordance: The Contested Vocabulary of Faith, Conjure, and Commerce
+          </h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-3xl pt-space-xs">
+            A critical semantic taxonomy mapping how language shifted between broadsheet pulpits, classified advertisements, courtroom records, and vernacular practitioners across a century of Southern journalism.
+          </p>
+</div>
+<!-- Archival Corpus Metric Bento -->
+<div class="lg:col-span-4 grid grid-cols-2 gap-space-sm">
+<div class="bg-surface p-space-md shadow-sm flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Taxonomic Entries</span>
+<span class="font-display-md text-display-md text-primary mt-space-xs">48</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-space-xs">Fully Collated Entries</span>
+</div>
+<div class="bg-surface p-space-md shadow-sm flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">KWIC Passages</span>
+<span class="font-display-md text-display-md text-primary mt-space-xs">2,163</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-space-xs">Indexed Microfilm Quotes</span>
+</div>
+<div class="col-span-2 bg-surface p-space-md shadow-sm flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider block">Periodical Base</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">4 Broadside Archives</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary uppercase text-right leading-tight">Savannah Tribune<br/>Atlanta Daily World<br/>Richmond Planet<br/>Carolina Times</span>
+</div>
+</div>
+</div>
+<!-- Semantic Lexical Filter Panel -->
+<div class="mt-space-md bg-surface p-space-md shadow-sm flex flex-col gap-space-md">
+<div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-space-md">
+<div class="flex-1 relative flex items-center">
+<span class="material-symbols-outlined text-secondary absolute left-space-xs pointer-events-none text-[20px]">search</span>
+<input class="w-full pl-8 pr-space-sm py-space-xs bg-surface font-body-md text-body-md text-on-surface placeholder:text-secondary focus:outline-none focus:bg-surface-container-low transition-colors" id="lexiconSearch" placeholder="Search lemma, keyword, citation text, or biblical cross-reference..." type="text"/>
+</div>
+<div class="flex items-center gap-space-xs text-secondary self-end md:self-auto">
+<span class="font-label-sm text-label-sm uppercase tracking-wider">View Mode:</span>
+<button class="px-space-sm py-space-xs bg-primary text-on-primary font-label-sm text-label-sm uppercase" id="viewGridBtn">Detailed Dossiers</button>
+<button class="px-space-sm py-space-xs bg-surface-container text-on-surface font-label-sm text-label-sm uppercase hover:bg-surface-variant" id="viewCompactBtn">Synoptic Table</button>
+</div>
+</div>
+<!-- Semantic Domain Chips & A-Z Ribbon -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-sm pt-space-xs">
+<!-- Filter Buttons -->
+<div class="flex flex-wrap items-center gap-space-xs" id="domainFilterGroup">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider mr-space-xs">Domains:</span>
+<button class="domain-btn active px-space-sm py-1 bg-primary text-on-primary font-label-sm text-label-sm uppercase transition-colors" data-domain="all">All Domains (48)</button>
+<button class="domain-btn px-space-sm py-1 bg-surface-container text-on-surface font-label-sm text-label-sm uppercase hover:bg-surface-variant transition-colors" data-domain="botanical">Botanical &amp; Traditional Healing</button>
+<button class="domain-btn px-space-sm py-1 bg-surface-container text-on-surface font-label-sm text-label-sm uppercase hover:bg-surface-variant transition-colors" data-domain="orthodox">Theological &amp; Orthodox</button>
+<button class="domain-btn px-space-sm py-1 bg-surface-container text-on-surface font-label-sm text-label-sm uppercase hover:bg-surface-variant transition-colors" data-domain="commercial">Commercial &amp; Mail-Order Occult</button>
+<button class="domain-btn px-space-sm py-1 bg-surface-container text-on-surface font-label-sm text-label-sm uppercase hover:bg-surface-variant transition-colors" data-domain="judicial">Judicial &amp; Criminalizing</button>
+<button class="domain-btn px-space-sm py-1 bg-surface-container text-on-surface font-label-sm text-label-sm uppercase hover:bg-surface-variant transition-colors" data-domain="epistemic">Epistemological &amp; Reassessment</button>
+</div>
+<!-- A-Z Alphabet Ribbon -->
+<div class="flex items-center gap-1 overflow-x-auto py-1 text-secondary text-label-sm font-label-sm">
+<span class="font-semibold text-primary px-1">A</span>
+<span class="hover:text-primary cursor-pointer px-1">B</span>
+<span class="text-primary font-bold px-1 bg-surface-container-high">C</span>
+<span class="text-primary font-bold px-1 bg-surface-container-high">D</span>
+<span class="hover:text-primary cursor-pointer px-1">E</span>
+<span class="hover:text-primary cursor-pointer px-1">F</span>
+<span class="text-primary font-bold px-1 bg-surface-container-high">G</span>
+<span class="hover:text-primary cursor-pointer px-1">H</span>
+<span class="hover:text-primary cursor-pointer px-1">I</span>
+<span class="hover:text-primary cursor-pointer px-1">J</span>
+<span class="hover:text-primary cursor-pointer px-1">K</span>
+<span class="text-primary font-bold px-1 bg-surface-container-high">L</span>
+<span class="hover:text-primary cursor-pointer px-1">M</span>
+<span class="hover:text-primary cursor-pointer px-1">N</span>
+<span class="hover:text-primary cursor-pointer px-1">O</span>
+<span class="text-primary font-bold px-1 bg-surface-container-high">P</span>
+<span class="hover:text-primary cursor-pointer px-1">Q</span>
+<span class="hover:text-primary cursor-pointer px-1">R</span>
+<span class="hover:text-primary cursor-pointer px-1">S</span>
+<span class="hover:text-primary cursor-pointer px-1">T</span>
+<span class="hover:text-primary cursor-pointer px-1">U</span>
+<span class="text-primary font-bold px-1 bg-surface-container-high">V</span>
+<span class="hover:text-primary cursor-pointer px-1">W</span>
+<span class="hover:text-primary cursor-pointer px-1">Z</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Scholarly Corpus & KWIC Worktable -->
+<section class="w-full max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl flex flex-col gap-space-xl">
+<!-- Visual Semantic Distribution & Corpus Frequency Chart -->
+<div class="w-full bg-surface-container-low p-space-lg shadow-sm">
+<div class="flex flex-col md:flex-row md:items-center justify-between pb-space-md gap-space-sm">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Corpus Distribution Analysis</span>
+<h2 class="font-headline-md text-headline-md text-primary">Shift in Frequency by Semantic Domain (1880–1975)</h2>
+</div>
+<div class="flex items-center gap-space-md text-label-sm font-label-sm text-secondary">
+<span class="flex items-center gap-1.5"><span class="w-3 h-3 bg-primary inline-block"></span> Clerical Pulpit Denunciations</span>
+<span class="flex items-center gap-1.5"><span class="w-3 h-3 bg-tertiary-container inline-block"></span> Mail-Order Ad Lines</span>
+<span class="flex items-center gap-1.5"><span class="w-3 h-3 bg-secondary inline-block"></span> Judicial Mentions</span>
+</div>
+</div>
+<!-- Responsive SVG Sparkline / Frequency Spectrum -->
+<div class="w-full h-36 relative mt-space-sm">
+<svg class="w-full h-full text-primary" fill="none" preserveaspectratio="none" viewbox="0 0 1000 130">
+<!-- Background guidelines -->
+<line stroke="currentColor" stroke-dasharray="4 4" stroke-opacity="0.08" x1="0" x2="1000" y1="20" y2="20"></line>
+<line stroke="currentColor" stroke-dasharray="4 4" stroke-opacity="0.08" x1="0" x2="1000" y1="60" y2="60"></line>
+<line stroke="currentColor" stroke-dasharray="4 4" stroke-opacity="0.08" x1="0" x2="1000" y1="100" y2="100"></line>
+<!-- Clerical Pulpit Line (Steep drop post-1930s) -->
+<path d="M 0,40 Q 150,15 300,25 T 500,75 T 750,95 T 1000,105" fill="none" stroke="#480017" stroke-width="2.5"></path>
+<!-- Mail Order Advertisements (Peak 1920-1945) -->
+<path d="M 0,110 Q 180,105 320,65 T 520,18 T 720,40 T 1000,85" fill="none" stroke="#473104" stroke-dasharray="6 2" stroke-width="2"></path>
+<!-- Judicial Arrest Nomenclature (Peaks during 1940s court crackdowns) -->
+<path d="M 0,120 Q 220,115 420,95 T 620,45 T 820,70 T 1000,98" fill="none" stroke="#605e5b" stroke-width="1.5"></path>
+<!-- Era Anchors -->
+<circle cx="280" cy="24" fill="#480017" r="4"></circle>
+<circle cx="520" cy="18" fill="#473104" r="4"></circle>
+<circle cx="620" cy="45" fill="#605e5b" r="4"></circle>
+<circle cx="950" cy="95" fill="#480017" r="4"></circle>
+</svg>
+<div class="flex justify-between text-label-sm font-label-sm text-secondary pt-2">
+<span>1880 • Reconstruction Fallout</span>
+<span>1915 • Great Migration Dawn</span>
+<span>1928 • Urban Broadsheet Zenith</span>
+<span>1948 • Fulton Police Court Purges</span>
+<span>1975 • Cultural Pan-African Reclamation</span>
+</div>
+</div>
+</div>
+<!-- Lexical Cards Bento Stream -->
+<div class="flex flex-col gap-space-xl" id="lexiconCardDeck">
+<!-- CARD 1: Conjure / Working Roots -->
+<article class="bg-surface shadow-md p-space-lg flex flex-col gap-space-md lexical-card" data-domain="botanical" data-lemma="conjure">
+<!-- Card Header / Identity Docket -->
+<div class="flex flex-wrap items-start justify-between gap-space-sm pb-space-sm bg-surface-container-low p-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm bg-tertiary-container text-on-tertiary font-bold px-space-xs py-0.5 uppercase tracking-wider">Botanical &amp; Traditional Healing</span>
+<span class="font-label-sm text-label-sm text-secondary">Lemma #01 • Lexicon ID: CONJ-ROOT-88</span>
+</div>
+<h3 class="font-display-md text-display-md text-primary mt-1">Conjure / Working Roots</h3>
+<span class="font-body-sm text-body-sm text-secondary italic">Also: "Laying Hands," "Rootwork," "The Old Knowledge," "Putting Something Down"</span>
+</div>
+<div class="flex flex-col items-end text-right">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Indexed Frequency</span>
+<span class="font-headline-lg text-headline-lg text-primary font-bold">412 <span class="text-body-sm font-normal text-secondary">citations</span></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Top Co-terms: Doctor • Trick • Graveyard Dust</span>
+</div>
+</div>
+<!-- 3-Way Discourse Matrix -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter pt-space-xs">
+<!-- Vernacular Voice -->
+<div class="flex flex-col bg-surface-container-low p-space-md">
+<div class="flex items-center gap-space-xs pb-space-xs">
+<span class="material-symbols-outlined text-[18px] text-tertiary">spa</span>
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Vernacular Rationale</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+              Ancestral pharmacology rooted in Lowcountry and Piedmont flora. Graveyard dirt, heart-leaf, Samson’s snakeroot, and sympathetic binding were used as practical protective measures against the hazards, wage theft, and daily somatic trauma of Jim Crow agrarian labor.
+            </p>
+</div>
+<!-- Broadsheet Clerical Voice -->
+<div class="flex flex-col bg-surface-container-low p-space-md">
+<div class="flex items-center gap-space-xs pb-space-xs">
+<span class="material-symbols-outlined text-[18px] text-primary">church</span>
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Clerical Broadsheet Frame</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+              Systematically condemned by educated black ministry as <em class="font-headline-sm text-primary">“heathen ignorance”</em> and <em class="font-headline-sm text-primary">“degrading superstition”</em> that humiliated the race before hostile white municipal authorities (<span class="italic">Savannah Tribune</span>, Nov 11, 1893).
+            </p>
+</div>
+<!-- Judicial Nomenclature -->
+<div class="flex flex-col bg-surface-container-low p-space-md">
+<div class="flex items-center gap-space-xs pb-space-xs">
+<span class="material-symbols-outlined text-[18px] text-secondary">gavel</span>
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Judicial &amp; Penal Frame</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+              Recorded in municipal court records as <em class="font-semibold text-on-surface">“Practicing Medicine Without a License,”</em> <em class="font-semibold text-on-surface">“Vagrancy,”</em> or <em class="font-semibold text-on-surface">“Cheating and Swindling.”</em> White judges mocked root-men while levying maximum municipal fines ($50–$100).
+            </p>
+</div>
+</div>
+<!-- Archival Primary Facsimile Inset -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center bg-surface-container p-space-md">
+<div class="lg:col-span-4 h-48 overflow-hidden relative shadow-inner">
+<div class="w-full h-full bg-cover bg-center" data-alt="High resolution archival monochrome scan of an aged yellowed broadsheet newspaper clipping from Savannah Tribune in 1893 showing dense 19th century typography with headlines condemning superstition and conjure practices in rural Georgia" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDcvgUcuIPAOFSyGI5xYmEJFMxrIvdcK0ulc3OdFjnSIpusAFTAgUkmFhtVeMt4AFDH0zwce4pU6vD1dE_ICWVplOVb58xo0Sc508-rjtUvZX9KkpPwEunC_aj3h2cPxI98_CzgfNX5oq34CES4-ioZ4fnCmqe2D_2U92I4yZR3YLBN33mykO7cjy1Qn94YMxKecOVtTWGsgHlQVHzvA2t4Ma5No4cZ2yNMRXoXMBg')"></div>
+<span class="absolute bottom-2 left-2 bg-primary/90 text-on-primary font-label-sm text-label-sm px-2 py-0.5">Savannah Tribune, Vol. XIX</span>
+</div>
+<div class="lg:col-span-8 flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Archival Transcript Sample • Case 402/GA</span>
+<blockquote class="font-headline-sm text-headline-sm text-primary italic leading-relaxed">
+              “The Negro race in Georgia cannot march into commercial liberty while paying fifty cents a bottle for red creek water to keep off the sheriff’s shadow.”
+            </blockquote>
+<p class="font-body-sm text-body-sm text-secondary mt-1">
+              Editorial by Rev. J. H. Deveaux, attacking traveling root physicians in Liberty County. Cross-referenced to TEI Document #ST-1893-11-11-P4.
+            </p>
+<div class="pt-space-xs">
+<button class="kwic-trigger text-primary font-label-sm text-label-sm uppercase flex items-center gap-1 hover:text-primary-container" data-lemma="conjure">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+                Inspect All 412 Concordance Occurrences Below
+              </button>
+</div>
+</div>
+</div>
+</article>
+<!-- CARD 2: Goofer Dust / Powders -->
+<article class="bg-surface shadow-md p-space-lg flex flex-col gap-space-md lexical-card" data-domain="botanical" data-lemma="goofer">
+<div class="flex flex-wrap items-start justify-between gap-space-sm pb-space-sm bg-surface-container-low p-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm bg-tertiary-container text-on-tertiary font-bold px-space-xs py-0.5 uppercase tracking-wider">Botanical &amp; Traditional Healing</span>
+<span class="font-label-sm text-label-sm text-secondary">Lemma #02 • Lexicon ID: DUST-GOOF-12</span>
+</div>
+<h3 class="font-display-md text-display-md text-primary mt-1">Goofer Dust / Powders</h3>
+<span class="font-body-sm text-body-sm text-secondary italic">Etymology: Kikongo “kufwa” (to die) • Compound: Grave soil, pulverized sulphur, dried reptiles</span>
+</div>
+<div class="flex flex-col items-end text-right">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Indexed Frequency</span>
+<span class="font-headline-lg text-headline-lg text-primary font-bold">184 <span class="text-body-sm font-normal text-secondary">citations</span></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Top Co-terms: Graveyard • Swindle • Fulton Court</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter pt-space-xs">
+<!-- Courtroom Cross-Examination -->
+<div class="bg-surface-container-low p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-secondary">account_balance</span>
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Courtroom Transcript: Eddie Varner (1948)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+              Testimony in Fulton County Civil Court: Laborer Eddie Varner sued an herb seller after parting with $10 (two days' wages at the brickyard) for a flannel sack of ash meant to soothe crippling lumbar arthritis:
+            </p>
+<div class="bg-surface p-space-sm mt-1">
+<span class="font-label-sm text-label-sm text-secondary block uppercase">Clerk Record:</span>
+<p class="font-body-sm text-body-sm italic text-on-surface">
+                “Q: What did he tell you was in the bag, Varner? A: He said it was cemetery dirt and red pepper. I guess you might call it goofer dust. Said if I wore it in my left shoe the joint pains would pass out into the earth.”
+              </p>
+</div>
+</div>
+<!-- Editorial Skepticism -->
+<div class="bg-surface-container-low p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-primary">newspaper</span>
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Broadsheet Editorial Counter-Narrative</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+              The <span class="italic">Atlanta Daily World</span> ran routine exposés on itinerant sellers along Decatur Street, characterizing goofer compounds as nothing more dangerous than <em>“spent furnace soot, powdered red clay, and pulverized floor sweepings sold to gullible tenant folk at daylight robbery prices.”</em>
+</p>
+<div class="mt-auto pt-space-sm">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Discourse Effect:</span>
+<p class="font-body-sm text-body-sm text-secondary">
+                Redefined sacred ancestral Bantu burial cosmology into secular urban bunco and industrial fraud.
+              </p>
+</div>
+</div>
+</div>
+</article>
+<!-- CARD 3: Prophetess vs. Medium vs. Necromancer -->
+<article class="bg-surface shadow-md p-space-lg flex flex-col gap-space-md lexical-card" data-domain="orthodox" data-lemma="prophetess">
+<div class="flex flex-wrap items-start justify-between gap-space-sm pb-space-sm bg-surface-container-low p-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm bg-primary text-on-primary font-bold px-space-xs py-0.5 uppercase tracking-wider">Theological &amp; Orthodox Boundary Conflict</span>
+<span class="font-label-sm text-label-sm text-secondary">Lemma #03 • Lexicon ID: THEO-SEER-49</span>
+</div>
+<h3 class="font-display-md text-display-md text-primary mt-1">Prophetess vs. Medium vs. Necromancer</h3>
+<span class="font-body-sm text-body-sm text-secondary italic">The Becton-Morris Theological Warfare (Richmond &amp; Norfolk, 1927–1928)</span>
+</div>
+<div class="flex flex-col items-end text-right">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Indexed Frequency</span>
+<span class="font-headline-lg text-headline-lg text-primary font-bold">298 <span class="text-body-sm font-normal text-secondary">citations</span></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Top Co-terms: Becton • Witchcraft • 2 Kings 22</span>
+</div>
+</div>
+<!-- Disputational Split View -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter pt-space-xs">
+<!-- Becton's Canonical Defense -->
+<div class="bg-surface-container-low p-space-md flex flex-col justify-between">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between pb-space-xs">
+<span class="font-label-lg text-label-lg text-primary uppercase font-bold">Josephine Becton’s Self-Definition</span>
+<span class="font-label-sm text-label-sm bg-surface text-secondary px-2 py-0.5">Prophetess • Seer</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+                Appealed simultaneously to the Authorized King James Scripture and transatlantic modernism. Cited Huldah the prophetess (2 Kings 22:14) and Samuel the seer (1 Samuel 9:9), while validating her parlor clairvoyance with Arthur Conan Doyle's popularized “Christian Spiritualism.”
+              </p>
+<blockquote class="bg-surface p-space-sm font-body-sm text-body-sm italic text-primary">
+                “If Samuel was permitted of Jehovah to find Saul's strayed asses for a silver coin, why should the black mothers of Norfolk be forbidden to ask me where their missing sons have departed?”
+              </blockquote>
+</div>
+<span class="font-label-sm text-label-sm text-secondary uppercase mt-space-sm">Source: Richmond Planet, Jan 14, 1928</span>
+</div>
+<!-- Rev. Morris's Denunciation -->
+<div class="bg-surface-container-low p-space-md flex flex-col justify-between">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between pb-space-xs">
+<span class="font-label-lg text-label-lg text-primary uppercase font-bold">Rev. A. A. Morris’s Pulpit Condemnation</span>
+<span class="font-label-sm text-label-sm bg-primary-container text-on-primary px-2 py-0.5">Medium • Necromancer</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+                Branded Becton a dangerous agent of moral decay. In a six-column pastoral front-page rejoinder in the <span class="italic">Richmond Planet</span>, Morris weaponized Deuteronomy 18:10–11, declaring any woman charging fifty cents for seances or spiritual numbers to be an unholy necromancer trafficking with demonic underworld shades.
+              </p>
+<div class="bg-surface p-space-sm font-body-sm text-body-sm text-secondary">
+<span class="font-label-sm text-label-sm text-primary font-bold uppercase block">Semantic Consequence:</span>
+                The broadsheet established a sharp linguistic firewall: “Prophet” was strictly male, pulpit-based, and anti-remunerative; “Medium” was feminine, illicit, and commercialized.
+              </div>
+</div>
+<span class="font-label-sm text-label-sm text-secondary uppercase mt-space-sm">Source: Baptist Ministers' Conference Report, 1927</span>
+</div>
+</div>
+</article>
+<!-- CARD 4: Lucky Kongo Rabbit Foot & Lodestone -->
+<article class="bg-surface shadow-md p-space-lg flex flex-col gap-space-md lexical-card" data-domain="commercial" data-lemma="lodestone">
+<div class="flex flex-wrap items-start justify-between gap-space-sm pb-space-sm bg-surface-container-low p-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm bg-tertiary text-on-tertiary font-bold px-space-xs py-0.5 uppercase tracking-wider">Commercial &amp; Mail-Order Occult</span>
+<span class="font-label-sm text-label-sm text-secondary">Lemma #04 • Lexicon ID: COMM-LODE-71</span>
+</div>
+<h3 class="font-display-md text-display-md text-primary mt-1">Lucky Kongo Rabbit Foot &amp; Lodestone</h3>
+<span class="font-body-sm text-body-sm text-secondary italic">The Classified Broadsheet Marketplace: Kongo Supply House (Memphis, TN)</span>
+</div>
+<div class="flex flex-col items-end text-right">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Indexed Frequency</span>
+<span class="font-headline-lg text-headline-lg text-primary font-bold">537 <span class="text-body-sm font-normal text-secondary">classified line-runs</span></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Revenue Est: $1,400/yr per paper (1932)</span>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Classified Ad Facsimile Reconstitution -->
+<div class="lg:col-span-5 bg-surface-container-low p-space-md flex flex-col justify-between">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Facsimile Typography Sample</span>
+<div class="bg-surface p-space-md shadow-sm">
+<span class="font-headline-sm text-headline-sm text-primary block text-center uppercase tracking-wide">Are You In Bad Luck?</span>
+<span class="font-label-sm text-label-sm text-secondary block text-center italic mt-1">Genuine Magnetic Lodestone • Drawn From King Solomon’s Mines</span>
+<p class="font-body-sm text-body-sm text-on-surface mt-space-sm text-justify">
+                  Do friends turn against you? Does your lover walk the other way? Win at Policy Numbers and Win In Love! Send $1.00 for the Genuine Congo Pair (One to Draw, One to Keep) with Free Bottle of Egyptian Fast-Luck Oil. Box 412, Memphis, Tennessee.
+                </p>
+<div class="mt-space-sm text-center">
+<span class="font-label-sm text-label-sm bg-primary-container text-on-primary px-space-xs py-0.5 uppercase">Carried weekly in Carolina Times, 1931–1936</span>
+</div>
+</div>
+</div>
+<p class="font-label-sm text-label-sm text-secondary mt-space-xs">
+              Archival Coordinate: Reel 14, Frame 0842 (Microfilm Master Negative Archive)
+            </p>
+</div>
+<!-- Editorial Disconnect & Financial Dependency Essay -->
+<div class="lg:col-span-7 flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<h4 class="font-headline-sm text-headline-sm text-primary">The Great Broadsheet Hypocrisy: Moral Crusades vs. Mail-Order Revenue</h4>
+<p class="font-body-md text-body-md text-on-surface">
+                While editorial pages ran blazing jeremiads against root doctors, back-page classified columns were financed almost entirely by occult mail-order houses in Chicago, Memphis, and Cincinnati. Editors like Louis Austin of the <span class="italic">Carolina Times</span> frequently traded vitriolic insults with local ministerial alliances who demanded the paper purge its lucky charm columns. Austin privately acknowledged that during the Great Depression, occult ads paid the pressmen's weekly wages.
+              </p>
+</div>
+<div class="grid grid-cols-3 gap-space-sm pt-space-md">
+<div class="bg-surface-container-low p-space-sm text-center">
+<span class="font-display-md text-display-md text-primary font-bold">68%</span>
+<span class="font-label-sm text-label-sm text-secondary block uppercase">Classified Revenue</span>
+</div>
+<div class="bg-surface-container-low p-space-sm text-center">
+<span class="font-display-md text-display-md text-primary font-bold">14</span>
+<span class="font-label-sm text-label-sm text-secondary block uppercase">Out-of-State Supply Houses</span>
+</div>
+<div class="bg-surface-container-low p-space-sm text-center">
+<span class="font-display-md text-display-md text-primary font-bold">3¢</span>
+<span class="font-label-sm text-label-sm text-secondary block uppercase">Rate per word in 1934</span>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- CARD 5: Voodoo / Hoodoo: From Jim Crow Stigma to Cultural Heritage -->
+<article class="bg-surface shadow-md p-space-lg flex flex-col gap-space-md lexical-card" data-domain="epistemic" data-lemma="voodoo">
+<div class="flex flex-wrap items-start justify-between gap-space-sm pb-space-sm bg-surface-container-low p-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm bg-tertiary-container text-on-tertiary font-bold px-space-xs py-0.5 uppercase tracking-wider">Epistemological &amp; Reassessment</span>
+<span class="font-label-sm text-label-sm text-secondary">Lemma #05 • Lexicon ID: EPIST-VOOD-99</span>
+</div>
+<h3 class="font-display-md text-display-md text-primary mt-1">Voodoo / Hoodoo</h3>
+<span class="font-body-sm text-body-sm text-secondary italic">Semantic Evolution: From Sensationalist Caricature (1890) to Decolonial Reclamation (1977)</span>
+</div>
+<div class="flex flex-col items-end text-right">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Indexed Frequency</span>
+<span class="font-headline-lg text-headline-lg text-primary font-bold">682 <span class="text-body-sm font-normal text-secondary">citations</span></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Polarity Inversion: Negative (-0.82) to Positive (+0.64)</span>
+</div>
+</div>
+<!-- Semantic Timeline Progression -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter pt-space-xs">
+<div class="bg-surface-container-low p-space-md flex flex-col justify-between">
+<div>
+<span class="font-label-sm text-label-sm bg-primary text-on-primary px-2 py-0.5 uppercase">Phase I • 1880–1920</span>
+<h4 class="font-headline-sm text-headline-sm text-primary mt-2">Sensationalist Stigma</h4>
+<p class="font-body-sm text-body-sm text-on-surface mt-1">
+                Mirrored white press sensationalism. Framed in yellow-journalism broadsheets as cannibalistic, orgiastic “Voodoo Cults” in New Orleans and the Sea Islands used to reinforce white narratives of racial unfitness for suffrage.
+              </p>
+</div>
+<span class="font-label-sm text-label-sm text-secondary italic pt-space-sm">Lexical context: “Barbarism,” “Black Art”</span>
+</div>
+<div class="bg-surface-container-low p-space-md flex flex-col justify-between">
+<div>
+<span class="font-label-sm text-label-sm bg-secondary text-on-secondary px-2 py-0.5 uppercase">Phase II • 1930–1960</span>
+<h4 class="font-headline-sm text-headline-sm text-primary mt-2">Zora Neale Hurston &amp; Folklore</h4>
+<p class="font-body-sm text-body-sm text-on-surface mt-1">
+                Initiated by Hurston’s 1935 work <span class="italic">Mules and Men</span>. Broadsheets shifted from absolute criminal demonization to anthropological curiosity, treating hoodoo as picturesque folklore of the rural older generation.
+              </p>
+</div>
+<span class="font-label-sm text-label-sm text-secondary italic pt-space-sm">Lexical context: “Folkways,” “Curiosities”</span>
+</div>
+<div class="bg-surface-container-low p-space-md flex flex-col justify-between">
+<div>
+<span class="font-label-sm text-label-sm bg-primary-container text-on-primary px-2 py-0.5 uppercase">Phase III • 1968–1977</span>
+<h4 class="font-headline-sm text-headline-sm text-primary mt-2">Cosmological Reclamation</h4>
+<p class="font-body-sm text-body-sm text-on-surface mt-1">
+                Led by Pan-African intellectuals like Dr. Faheem Ashanti in late-1970s academic essays. Vodun recognized as an intact Dahomean and Yoruba theological cosmology preserved through centuries of transatlantic resistance.
+              </p>
+</div>
+<span class="font-label-sm text-label-sm text-secondary italic pt-space-sm">Lexical context: “Ancestral Science,” “Resistance”</span>
+</div>
+</div>
+</article>
+<!-- CARD 6: Divine Healing & Anointed Handkerchiefs -->
+<article class="bg-surface shadow-md p-space-lg flex flex-col gap-space-md lexical-card" data-domain="commercial" data-lemma="handkerchief">
+<div class="flex flex-wrap items-start justify-between gap-space-sm pb-space-sm bg-surface-container-low p-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm bg-tertiary text-on-tertiary font-bold px-space-xs py-0.5 uppercase tracking-wider">Ecclesiastical Commercialism</span>
+<span class="font-label-sm text-label-sm text-secondary">Lemma #06 • Lexicon ID: ECCL-HAND-54</span>
+</div>
+<h3 class="font-display-md text-display-md text-primary mt-1">Divine Healing &amp; Anointed Handkerchiefs</h3>
+<span class="font-body-sm text-body-sm text-secondary italic">Acts 19:12 Reappropriated: The Borderline of Revival Faith and Religious Racketeering</span>
+</div>
+<div class="flex flex-col items-end text-right">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Indexed Frequency</span>
+<span class="font-headline-lg text-headline-lg text-primary font-bold">250 <span class="text-body-sm font-normal text-secondary">citations</span></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Top Co-terms: Rev. Smith • Mail Order • Post Office Fraud</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter pt-space-xs">
+<div class="bg-surface-container-low p-space-md flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Scriptural Orthodox Grounding</span>
+<p class="font-body-sm text-body-sm text-on-surface">
+              Mainstream storefront holiness and Pentecostal bodies (including COGIC and Independent Baptists) defended the distribution of handkerchiefs blessed by the elder upon prayer mats, invoking Acts 19:12: <em>“So that from his body were brought unto the sick handkerchiefs or aprons, and the diseases departed from them.”</em>
+</p>
+</div>
+<div class="bg-surface-container-low p-space-md flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">The 1954 Postal Fraud Investigation</span>
+<p class="font-body-sm text-body-sm text-on-surface">
+              Denounced by investigative columnist H. Albert Smith in the <span class="italic">Atlanta Daily World</span> as “industrial spiritual racketeering.” Promoters sold 10-cent machine-hemmed rags soaked in cheap rosewater for $5.00 cash pledges, leading the US Postmaster General to issue 38 cease-and-desist orders across Georgia and Alabama.
+            </p>
+</div>
+</div>
+</article>
+</div>
+<!-- Concordance KWIC Inspector (Key Word In Context) -->
+<div class="w-full bg-surface-container-low p-space-lg shadow-md flex flex-col gap-space-md" id="kwicInspector">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm pb-space-sm">
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="px-space-xs py-0.5 bg-primary text-on-primary font-label-sm text-label-sm uppercase tracking-wider">Live Concordance Engine</span>
+<span class="font-label-sm text-label-sm text-secondary">Interactive Text Collation</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary mt-1">Key Word in Context (KWIC) Microfilm Cross-Referencer</h2>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm text-secondary uppercase">Active Filter:</span>
+<span class="px-space-sm py-1 bg-surface font-label-sm text-label-sm font-bold text-primary uppercase shadow-sm" id="activeKwicLemma">All Lemmas (Showing 6 of 2,163)</span>
+</div>
+</div>
+<!-- Scholarly Concordance Table -->
+<div class="overflow-x-auto bg-surface shadow-sm">
+<table class="w-full text-left font-body-sm text-body-sm">
+<thead class="bg-surface-container font-label-sm text-label-sm uppercase tracking-wider text-secondary">
+<tr>
+<th class="py-space-sm px-space-md">Date &amp; Periodical</th>
+<th class="py-space-sm px-space-md text-right">Left Context (Preceding)</th>
+<th class="py-space-sm px-space-xs text-center font-bold text-primary">Matched Keyword</th>
+<th class="py-space-sm px-space-md">Right Context (Succeeding)</th>
+<th class="py-space-sm px-space-sm text-right">Microfilm Ref</th>
+</tr>
+</thead>
+<tbody class="text-on-surface font-body-sm" id="kwicTableBody">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low transition-colors" data-kwic-term="conjure">
+<td class="py-space-sm px-space-md whitespace-nowrap">
+<span class="font-bold text-primary block font-headline-sm">Savannah Tribune</span>
+<span class="text-secondary font-label-sm text-label-sm">Nov 11, 1893 • p. 4</span>
+</td>
+<td class="py-space-sm px-space-md text-right text-secondary">
+                ...our rural brothers are still misled by those practicing
+              </td>
+<td class="py-space-sm px-space-xs text-center whitespace-nowrap">
+<span class="px-2 py-1 bg-primary-container text-on-primary font-bold uppercase text-label-sm font-label-sm">conjure roots</span>
+</td>
+<td class="py-space-sm px-space-md text-on-surface">
+                under the dark pines of Bryan County, selling red water...
+              </td>
+<td class="py-space-sm px-space-sm text-right whitespace-nowrap">
+<a class="font-label-sm text-label-sm text-primary underline hover:text-primary-container" href="#">ST-1893-R02-F114</a>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low transition-colors" data-kwic-term="lodestone">
+<td class="py-space-sm px-space-md whitespace-nowrap">
+<span class="font-bold text-primary block font-headline-sm">Carolina Times</span>
+<span class="text-secondary font-label-sm text-label-sm">Jun 20, 1931 • p. 8</span>
+</td>
+<td class="py-space-sm px-space-md text-right text-secondary">
+                ...special delivery shipment of seven genuine pairs of
+              </td>
+<td class="py-space-sm px-space-xs text-center whitespace-nowrap">
+<span class="px-2 py-1 bg-primary text-on-primary font-bold uppercase text-label-sm font-label-sm">magnetic lodestone</span>
+</td>
+<td class="py-space-sm px-space-md text-on-surface">
+                guaranteed to turn the numbers your way before Sunday...
+              </td>
+<td class="py-space-sm px-space-sm text-right whitespace-nowrap">
+<a class="font-label-sm text-label-sm text-primary underline hover:text-primary-container" href="#">CT-1931-R14-F092</a>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low transition-colors" data-kwic-term="prophetess">
+<td class="py-space-sm px-space-md whitespace-nowrap">
+<span class="font-bold text-primary block font-headline-sm">Richmond Planet</span>
+<span class="text-secondary font-label-sm text-label-sm">Feb 04, 1928 • p. 1</span>
+</td>
+<td class="py-space-sm px-space-md text-right text-secondary">
+                ...the council refuses to sanction this so-called
+              </td>
+<td class="py-space-sm px-space-xs text-center whitespace-nowrap">
+<span class="px-2 py-1 bg-primary-container text-on-primary font-bold uppercase text-label-sm font-label-sm">prophetess</span>
+</td>
+<td class="py-space-sm px-space-md text-on-surface">
+                who claims to walk with Deborah while reading postal drafts...
+              </td>
+<td class="py-space-sm px-space-sm text-right whitespace-nowrap">
+<a class="font-label-sm text-label-sm text-primary underline hover:text-primary-container" href="#">RP-1928-R09-F410</a>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low transition-colors" data-kwic-term="goofer">
+<td class="py-space-sm px-space-md whitespace-nowrap">
+<span class="font-bold text-primary block font-headline-sm">Atlanta Daily World</span>
+<span class="text-secondary font-label-sm text-label-sm">Oct 19, 1948 • p. 3</span>
+</td>
+<td class="py-space-sm px-space-md text-right text-secondary">
+                ...Varner testified that he scattered ten dollars worth of
+              </td>
+<td class="py-space-sm px-space-xs text-center whitespace-nowrap">
+<span class="px-2 py-1 bg-primary text-on-primary font-bold uppercase text-label-sm font-label-sm">goofer dust</span>
+</td>
+<td class="py-space-sm px-space-md text-on-surface">
+                across his doorstep to keep the rheumatism from his legs...
+              </td>
+<td class="py-space-sm px-space-sm text-right whitespace-nowrap">
+<a class="font-label-sm text-label-sm text-primary underline hover:text-primary-container" href="#">ADW-1948-R22-F771</a>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="hover:bg-surface-container-low transition-colors" data-kwic-term="voodoo">
+<td class="py-space-sm px-space-md whitespace-nowrap">
+<span class="font-bold text-primary block font-headline-sm">Atlanta Daily World</span>
+<span class="text-secondary font-label-sm text-label-sm">Aug 14, 1977 • p. 5</span>
+</td>
+<td class="py-space-sm px-space-md text-right text-secondary">
+                ...Dr. Ashanti maintained that what white courts called
+              </td>
+<td class="py-space-sm px-space-xs text-center whitespace-nowrap">
+<span class="px-2 py-1 bg-primary-container text-on-primary font-bold uppercase text-label-sm font-label-sm">voodoo &amp; hoodoo</span>
+</td>
+<td class="py-space-sm px-space-md text-on-surface">
+                was the preservation of legitimate West African medical ethics...
+              </td>
+<td class="py-space-sm px-space-sm text-right whitespace-nowrap">
+<a class="font-label-sm text-label-sm text-primary underline hover:text-primary-container" href="#">ADW-1977-R49-F012</a>
+</td>
+</tr>
+<!-- Row 6 -->
+<tr class="hover:bg-surface-container-low transition-colors" data-kwic-term="handkerchief">
+<td class="py-space-sm px-space-md whitespace-nowrap">
+<span class="font-bold text-primary block font-headline-sm">Atlanta Daily World</span>
+<span class="text-secondary font-label-sm text-label-sm">Dec 02, 1954 • p. 2</span>
+</td>
+<td class="py-space-sm px-space-md text-right text-secondary">
+                ...thousands of desperate sick souls sending two dollars for
+              </td>
+<td class="py-space-sm px-space-xs text-center whitespace-nowrap">
+<span class="px-2 py-1 bg-primary text-on-primary font-bold uppercase text-label-sm font-label-sm">anointed handkerchiefs</span>
+</td>
+<td class="py-space-sm px-space-md text-on-surface">
+                while the promoter sits in an air-conditioned Buick...
+              </td>
+<td class="py-space-sm px-space-sm text-right whitespace-nowrap">
+<a class="font-label-sm text-label-sm text-primary underline hover:text-primary-container" href="#">ADW-1954-R29-F332</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="flex flex-col sm:flex-row items-center justify-between gap-space-sm pt-space-xs text-secondary font-label-sm text-label-sm">
+<span>Showing 6 of 2,163 total matched sentences</span>
+<div class="flex items-center gap-space-xs">
+<button class="px-3 py-1 bg-surface shadow-sm text-primary font-bold hover:bg-surface-container">Prev Page</button>
+<span class="px-2">Page 1 of 361</span>
+<button class="px-3 py-1 bg-surface shadow-sm text-primary font-bold hover:bg-surface-container">Next Page</button>
+</div>
+</div>
+</div>
+<!-- Editorial Methodology & Lexicographical Protocol Footing -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter bg-surface-container-low p-space-lg shadow-sm">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Corpus Lemma Standardization</span>
+<p class="font-body-sm text-body-sm text-secondary">
+          Lexical spellings were normalized across TEI-P5 standards. Variant spellings (“Goopher,” “Gopher,” “Voudou,” “Hoodooism”) are tagged to single unified semantic nodes to reflect morphological evolution without erasing dialectal orthography.
+        </p>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Sensory Semantics &amp; Context Scoring</span>
+<p class="font-body-sm text-body-sm text-secondary">
+          Each citation passage was tagged by two independent humanities coders evaluating semantic register: <em>Derogatory/Satirical</em>, <em>Commercial/Transactional</em>, <em>Sacred/Orthodox</em>, or <em>Vernacular Protective</em>.
+        </p>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Citation &amp; TEI Export</span>
+<p class="font-body-sm text-body-sm text-secondary">
+          Scholars may export the complete 48-entry concordance in TEI-XML or CSV format using the monograph persistent identifier: <span class="font-mono text-label-sm text-on-surface">doi:10.1086/spar.2024.04.lexicon</span>.
+        </p>
+</div>
+</div>
+</section>
+<!-- Interactive Filtering & Search Script -->
+<script>
+    (function initConcordanceEngine() {
+      const searchInput = document.getElementById('lexiconSearch');
+      const domainButtons = document.querySelectorAll('#domainFilterGroup .domain-btn');
+      const cards = document.querySelectorAll('.lexical-card');
+      const kwicRows = document.querySelectorAll('#kwicTableBody tr');
+      const activeKwicLabel = document.getElementById('activeKwicLemma');
+      const kwicTriggers = document.querySelectorAll('.kwic-trigger');
+
+      let currentDomain = 'all';
+
+      // Domain Filtering Logic
+      domainButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          domainButtons.forEach(b => {
+            b.classList.remove('bg-primary', 'text-on-primary', 'active');
+            b.classList.add('bg-surface-container', 'text-on-surface');
+          });
+          btn.classList.add('bg-primary', 'text-on-primary', 'active');
+          btn.classList.remove('bg-surface-container', 'text-on-surface');
+
+          currentDomain = btn.getAttribute('data-domain');
+          applyFilters();
+        });
+      });
+
+      // Search Query Logic
+      searchInput.addEventListener('input', () => {
+        applyFilters();
+      });
+
+      function applyFilters() {
+        const query = searchInput.value.toLowerCase().trim();
+
+        cards.forEach(card => {
+          const cardDomain = card.getAttribute('data-domain');
+          const cardText = card.textContent.toLowerCase();
+          const matchesDomain = (currentDomain === 'all' || cardDomain === currentDomain);
+          const matchesQuery = !query || cardText.includes(query);
+
+          if (matchesDomain && matchesQuery) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      }
+
+      // KWIC jump trigger
+      kwicTriggers.forEach(trigger => {
+        trigger.addEventListener('click', (e) => {
+          const targetLemma = trigger.getAttribute('data-lemma');
+          activeKwicLabel.textContent = 'Filtered Lemma: ' + targetLemma.toUpperCase();
+
+          kwicRows.forEach(row => {
+            const rowTerm = row.getAttribute('data-kwic-term');
+            if (rowTerm === targetLemma) {
+              row.style.display = 'table-row';
+            } else {
+              row.style.display = 'none';
+            }
+          });
+
+          const kwicElement = document.getElementById('kwicInspector');
+          if (kwicElement) {
+            kwicElement.scrollIntoView({ behavior: 'smooth' });
+          }
+        });
+      });
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-low mt-space-xl shadow-[0_-1px_6px_rgba(0,0,0,0.02)]"><div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl"><div class="grid grid-cols-1 md:grid-cols-4 gap-gutter mb-space-xl"><div class="md:col-span-2 flex flex-col gap-space-sm"><span class="font-headline-sm text-headline-sm text-primary">The Southern Press Archival Review</span><p class="font-body-sm text-body-sm text-on-surface-variant max-w-xl">A peer-reviewed digital humanities publishing collective and facsimile corpus documenting the historical Black broadsheet, independent press, and rural regional periodicals across the American South from Reconstruction to the post-Civil Rights era.</p><div class="flex flex-wrap items-center gap-space-md pt-space-xs text-on-surface-variant"><span class="font-label-sm text-label-sm uppercase tracking-wider">ISSN 2837-194X (Online)</span><span class="font-label-sm text-label-sm uppercase tracking-wider">•</span><span class="font-label-sm text-label-sm uppercase tracking-wider">LCCN 2023-948110</span></div></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider">Archival Provenance</span><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><li>Library of Congress Rare Book Div.</li><li>DigitalNC Newspaper Project</li><li>Moorland-Spingarn Research Center</li><li>Southern Historical Collection (SHC)</li><li>Microfilm Master Negative Archive</li></ul></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-on-surface uppercase tracking-wider">Scholarly Access</span><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><li>TEI-XML Transcriptions</li><li>METS/ALTO OCR Datasets</li><li>IIIF Image Manifests</li><li>Zotero / BibTeX Feeds</li><li>Peer Review Protocol</li></ul></div></div><div class="pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-md text-on-surface-variant"><p class="font-label-sm text-label-sm">© 2024 The Southern Press Archival Review. Open access publication licensed under Creative Commons Attribution-NonCommercial 4.0 International (CC-BY-NC 4.0).</p><div class="flex items-center gap-space-md"><span class="font-label-sm text-label-sm uppercase">Persistent DOI: 10.1086/spar.2024.04</span><span class="font-label-sm text-label-sm uppercase">UNC Chapel Hill • Howard Univ. Press</span></div></div></div></footer></body></html>
